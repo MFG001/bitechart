@@ -338,6 +338,21 @@ summary:focus-visible {
   font-size: 1.125rem;
 }
 
+.motto {
+  margin-top: 14px;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 560;
+  font-size: 1.2rem;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.footer-copy .motto {
+  margin-top: 8px;
+  font-size: 1.05rem;
+}
+
 .stats {
   display: grid;
   gap: 10px;
