@@ -2,6 +2,5 @@
   <title>BiteChart</title>
   <rect width="64" height="64" rx="16" fill="#0b645a"/>
   <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="14.8" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.5"/>
-  <path d="M17 32c0-9 11-13 21-8l12-8-4 16 4 16-12-8c-10 5-21 1-21-8z" fill="none" stroke="#f4fffb" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="26" cy="31" r="1.7" fill="#f4fffb"/>
+  <path fill="none" stroke="#f4fffb" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M26.34 27.9C27.34 25.78 29.09 23.93 31.4 22.54C33.7 21.16 36.46 20.3 39.37 20.07C42.28 19.83 45.21 20.23 47.84 21.21C50.47 22.2 52.68 23.73 54.23 25.64C55.78 27.55 56.6 29.75 56.6 32C56.6 34.25 55.78 36.45 54.23 38.36C52.68 40.27 50.47 41.8 47.84 42.79C45.21 43.77 42.28 44.17 39.37 43.93C36.46 43.7 33.7 42.84 31.4 41.46C29.09 40.07 27.34 38.22 26.34 36.1C19.37 40.43 13.14 44.31 8 47.5C11.2 42.2 14.6 36.4 17.6 32C14.6 27.6 11.2 21.8 8 16.5C13.14 19.69 19.37 23.57 26.34 27.9Z"/>
 </svg>
