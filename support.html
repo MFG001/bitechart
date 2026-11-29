@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e5f4ef">
+  <meta name="format-detection" content="telephone=no">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("bitechart-theme");
+        var theme = stored === "light" || stored === "dark"
+          ? stored
+          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        var root = document.documentElement;
+        root.setAttribute("data-theme", theme);
+        root.style.colorScheme = theme;
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", theme === "dark" ? "#07141e" : "#e5f4ef");
+      } catch (e) {}
+    })();
+  </script>
+  <title>Support — BiteChart</title>
+  <meta name="description" content="BiteChart support for iPhone and iPad: ZIP code coverage, the scientific Bite Index, Lakes, Shore, and Offshore modes, App Store subscriptions, and account deletion.">
+  <meta property="og:title" content="Support — BiteChart">
+  <meta property="og:description" content="FAQ and contact for the BiteChart fishing report on iPhone and iPad.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="mask-icon" href="favicon.svg" color="#0b645a">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <img src="favicon.svg" alt="" width="36" height="36">
+        BiteChart
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html#forecast">Forecast</a>
+        <a href="index.html#waters">Waters</a>
+        <a href="index.html#membership">Membership</a>
+        <a href="support.html" aria-current="page">Support</a>
+      </nav>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch color theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
+          <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M4.8 4.8l1.6 1.6M17.6 17.6l1.6 1.6M19.2 4.8l-1.6 1.6M6.4 17.6l-1.6 1.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M15.5 3.5a7.8 7.8 0 1 0 5 12.2A8.5 8.5 0 0 1 15.5 3.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="content" class="page" tabindex="-1">
+    <div class="page-wrap">
+      <p class="kicker">BiteChart</p>
+      <h1>Support</h1>
+      <p class="lede">Answers for forecasts, memberships, and accounts on iPhone and iPad. Billing questions for a subscription go through Apple. Account questions stay in the app so they remain private.</p>
+
+      <section id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">FAQ</h2>
+        <div class="faq">
+          <details id="coverage">
+            <summary>Which ZIP codes does BiteChart cover?</summary>
+            <p>BiteChart covers United States ZIP codes and the coastal waters of the United States. That includes inland lakes, shorelines, bays, and offshore waters along the Atlantic, the Gulf of Mexico, the Pacific, Alaska, and Hawaii.</p>
+            <p>Enter a ZIP code, or allow location once and BiteChart will suggest one. You can refuse location and type the ZIP code yourself. A coastal ZIP code can show shore and offshore forecasts. An inland ZIP code centers on lakes and other inland water. Offshore mode for coastal waters is part of Captain.</p>
+          </details>
+          <details id="bite-index">
+            <summary>How does the scientific Bite Index work?</summary>
+            <p>The Bite Index is one score for a water and a species. BiteChart builds it from five conditions: water temperature, air temperature, tides where the water has them, barometric pressure, and solunar major and minor periods.</p>
+            <p>Species forecasts retune those conditions. A falling barometer and a moving tide do not mean the same thing for largemouth in a lake as they do for striped bass on the coast. Lakes mode leaves tides out where there is no tide. Shore and Offshore include the tide.</p>
+            <p>The score is there to time the trip. It is a forecast built from those conditions, and the fish still decide.</p>
+          </details>
+          <details id="modes">
+            <summary>What do Lakes, Shore, and Offshore mean?</summary>
+            <p><strong>Lakes</strong> is for inland lakes and reservoirs. Temperature, barometric pressure, and solunar periods lead the index.</p>
+            <p><strong>Shore</strong> is for beaches, piers, jetties, bays, and inlets. The tide joins the index, with the weather on that stretch of coast.</p>
+            <p><strong>Offshore</strong> is for US coastal waters and is included with Captain. It uses the same science, tuned for offshore species and the weather outside the inlet.</p>
+          </details>
+          <details id="subscriptions">
+            <summary>How do I manage or restore an App Store subscription?</summary>
+            <p>Angler and Captain are billed by Apple as auto-renewable in-app purchases. Shoreline is free. Payment is charged to your Apple ID. A subscription renews until you cancel it at least 24 hours before the period ends.</p>
+            <ol>
+              <li>To subscribe, open BiteChart, go to Settings > Membership, and choose Angler or Captain.</li>
+              <li>To restore a membership on another device, sign in to the App Store with the same Apple ID. In BiteChart, open Settings > Membership > Restore Purchases.</li>
+              <li>To cancel or change renewal, open the iOS Settings app, tap your name, tap Subscriptions, and select BiteChart. Apple’s guide is <a href="https://support.apple.com/HT202039">Manage subscriptions on your Apple device</a>.</li>
+            </ol>
+            <p>Deleting your BiteChart account does not cancel the Apple subscription. Cancel it with Apple, before or after you delete the account. Refunds are handled by Apple.</p>
+          </details>
+          <details id="delete-account">
+            <summary>How do I delete my account?</summary>
+            <p>Deletion happens inside BiteChart. This website cannot delete an account.</p>
+            <ol>
+              <li>Open BiteChart and sign in.</li>
+              <li>Open Settings.</li>
+              <li>Tap Account.</li>
+              <li>Tap Delete Account and confirm.</li>
+            </ol>
+            <p>Confirmation removes the account and the personal information tied to it, including your profile, sign-in details BiteChart stores, ZIP codes saved on the account, and bite reports filed with the account. Those reports come off the community board. The exact path and what is removed are also in the <a href="privacy.html#deletion">Privacy Policy</a>.</p>
+            <p>Cancel an active subscription separately under your name > Subscriptions in the iOS Settings app. If you cannot open the account screen, use Settings > Support on a device where you are still signed in and ask for deletion.</p>
+          </details>
+          <details id="tiers">
+            <summary>What do Shoreline, Angler, and Captain include?</summary>
+            <p><strong>Shoreline</strong> is free. It includes lakes and shore forecasts, with reserved ad slots kept outside the chart.</p>
+            <p><strong>Angler</strong> is the ad-free membership for those same lakes and shore forecasts.</p>
+            <p><strong>Captain</strong> is the offshore pro membership. It includes everything in Angler, plus Offshore mode for US coastal waters.</p>
+          </details>
+          <details id="spots">
+            <summary>What does a community bite report show?</summary>
+            <p>Three taps file a report: the water, a species icon, and the bite strength. The board shows a general water area, such as the lake, bay, or stretch of coast. Exact coordinates of a private spot stay off the report.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <h2>Contact</h2>
+        <p class="intro">Pick the path that matches the question. Account and billing details belong in a private channel, not on a public page.</p>
+        <div class="contact-grid">
+          <article class="card">
+            <h3>In the app</h3>
+            <p>Open Settings > Support. That note reaches BiteChart with your app version attached. Include your iPhone or iPad model and iOS version.</p>
+            <p>Leave out your password and your full payment number. Apple already has the receipt.</p>
+          </article>
+          <article class="card">
+            <h3>Subscriptions</h3>
+            <p>Apple charges Angler and Captain and handles renewals, cancellations, and refunds.</p>
+            <p>Use Settings > your name > Subscriptions on the device, or read <a href="https://support.apple.com/HT202039">Apple’s subscription guide</a>. Restore inside BiteChart with Settings > Membership > Restore Purchases.</p>
+          </article>
+          <article class="card">
+            <h3>This website</h3>
+            <p>These pages are static. A note about the website itself can go to the <a href="https://github.com/MFG001/bitechart/issues">BiteChart repository issues</a>.</p>
+            <p>For a private account or privacy request, use Settings > Support in the app. The <a href="privacy.html">Privacy Policy</a> describes what the app stores and how deletion works.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <p class="footer-brand">BiteChart</p>
+      <p class="footer-copy">Scientific bite-time forecasts for US lakes, shorelines, and coastal waters. For iPhone and iPad.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="support.html" aria-current="page">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+      <p class="legal">© 2026 BiteChart</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

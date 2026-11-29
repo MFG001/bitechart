@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e5f4ef">
+  <meta name="format-detection" content="telephone=no">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("bitechart-theme");
+        var theme = stored === "light" || stored === "dark"
+          ? stored
+          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        var root = document.documentElement;
+        root.setAttribute("data-theme", theme);
+        root.style.colorScheme = theme;
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", theme === "dark" ? "#07141e" : "#e5f4ef");
+      } catch (e) {}
+    })();
+  </script>
+  <title>BiteChart — Scientific Fishing Reports for iPhone &amp; iPad</title>
+  <meta name="description" content="BiteChart forecasts bite times for US lakes, shore, and offshore waters by ZIP code. A scientific Bite Index for iPhone and iPad, built from temperature, tides, pressure, and solunar periods.">
+  <meta property="og:title" content="BiteChart — Scientific Fishing Reports">
+  <meta property="og:description" content="Bite times for US lakes, shore, and offshore waters, by ZIP code. For iPhone and iPad.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="mask-icon" href="favicon.svg" color="#0b645a">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <img src="favicon.svg" alt="" width="36" height="36">
+        BiteChart
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#forecast">Forecast</a>
+        <a href="#waters">Waters</a>
+        <a href="#membership">Membership</a>
+        <a href="support.html">Support</a>
+      </nav>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch color theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
+          <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M4.8 4.8l1.6 1.6M17.6 17.6l1.6 1.6M19.2 4.8l-1.6 1.6M6.4 17.6l-1.6 1.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M15.5 3.5a7.8 7.8 0 1 0 5 12.2A8.5 8.5 0 0 1 15.5 3.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="content" tabindex="-1">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker">US &amp; coastal waters</p>
+          <h1>Know when the bite is on.</h1>
+          <p class="lede">BiteChart is the scientific fishing report for iPhone and iPad. Choose a US ZIP code and read lakes, shore, and offshore bite times from water temperature, air temperature, tides, barometric pressure, and solunar periods.</p>
+          <dl class="stats">
+            <div>
+              <dt>Waters</dt>
+              <dd>Lakes, shore, offshore</dd>
+            </div>
+            <div>
+              <dt>Place</dt>
+              <dd>Any US ZIP code</dd>
+            </div>
+            <div>
+              <dt>Devices</dt>
+              <dd>iPhone and iPad</dd>
+            </div>
+          </dl>
+          <div class="hero-actions">
+            <a class="button" href="#forecast">See the forecast</a>
+            <a class="button button-quiet" href="support.html">Support &amp; FAQ</a>
+          </div>
+        </div>
+
+        <div class="tray">
+          <p class="fig">Sample screen · not a live forecast</p>
+          <div class="stage" aria-hidden="true">
+            <article class="card device">
+              <p class="device-label">iPad</p>
+              <div class="device-top">
+                <span class="device-name">
+                  <img src="favicon.svg" alt="" width="22" height="22">
+                  BiteChart
+                </span>
+                <span class="zip">Sample · 02840</span>
+              </div>
+              <div class="seg">
+                <span>Lakes</span>
+                <span class="is-on">Shore</span>
+                <span>Offshore</span>
+              </div>
+              <div class="score-row">
+                <p>
+                  <strong>82</strong>
+                  <span class="score-kicker">Bite Index · striped bass</span>
+                </p>
+                <p class="window">Morning window<b>6:10–8:40 AM</b></p>
+              </div>
+              <svg class="chart" viewBox="0 0 520 150" role="presentation">
+                <path class="chart-grid" d="M8 40H512M8 80H512M8 120H512"></path>
+                <path class="chart-fill" d="M10 118C40 118 60 52 104 44C148 36 168 96 214 104C262 112 292 72 344 50C396 28 436 64 508 74V138H10Z"></path>
+                <path class="chart-line" d="M10 118C40 118 60 52 104 44C148 36 168 96 214 104C262 112 292 72 344 50C396 28 436 64 508 74"></path>
+                <circle class="chart-peak" cx="104" cy="44" r="5.5"></circle>
+                <circle class="chart-minor" cx="344" cy="50" r="4"></circle>
+              </svg>
+              <ul class="factors">
+                <li>Water 52°</li>
+                <li>Air 48°</li>
+                <li>Tide rising</li>
+                <li>30.02 in</li>
+                <li>Solunar major</li>
+              </ul>
+              <p class="micro">Species this morning</p>
+              <ul class="species">
+                <li class="is-on">
+                  <span class="tag">SB</span>
+                  <span><strong>Striped bass</strong><em>Morone saxatilis</em></span>
+                  <b>82</b>
+                </li>
+                <li>
+                  <span class="tag">BF</span>
+                  <span><strong>Bluefish</strong><em>Pomatomus saltatrix</em></span>
+                  <b>74</b>
+                </li>
+                <li>
+                  <span class="tag">TG</span>
+                  <span><strong>Tautog</strong><em>Tautoga onitis</em></span>
+                  <b>63</b>
+                </li>
+              </ul>
+            </article>
+
+            <article class="card device">
+              <p class="device-label">iPhone</p>
+              <p class="micro">3-tap icon report</p>
+              <ol class="taps">
+                <li>
+                  <span class="n">1</span>
+                  <svg viewBox="0 0 32 32" aria-hidden="true">
+                    <path d="M4 12c2.2 2 4.2 2 6.4 0s4.2-2 6.4 0 4.2 2 6.4 0 4.2-2 6.4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+                    <path d="M4 20c2.2 2 4.2 2 6.4 0s4.2-2 6.4 0 4.2 2 6.4 0 4.2-2 6.4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+                  </svg>
+                  <span>Water</span>
+                </li>
+                <li>
+                  <span class="n">2</span>
+                  <svg viewBox="0 0 32 32" aria-hidden="true">
+                    <path d="M6 16c4-6 10-6 14-3l6-4-2 7 2 7-6-4c-4 3-10 3-14-3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+                    <circle cx="12" cy="15.5" r="1" fill="currentColor"></circle>
+                  </svg>
+                  <span>Species</span>
+                </li>
+                <li class="is-on">
+                  <span class="n">3</span>
+                  <svg viewBox="0 0 32 32" aria-hidden="true">
+                    <rect x="6" y="18" width="4.5" height="8" rx="1.4" fill="currentColor"></rect>
+                    <rect x="13.8" y="12" width="4.5" height="14" rx="1.4" fill="currentColor"></rect>
+                    <rect x="21.6" y="6" width="4.5" height="20" rx="1.4" fill="currentColor"></rect>
+                  </svg>
+                  <span>Bite</span>
+                </li>
+              </ol>
+              <p class="posted">Posted to the Newport area.</p>
+              <p class="fine">The report names the general water and leaves exact coordinates off the board.</p>
+            </article>
+          </div>
+          <p class="sample-note">Sample iPad forecast and iPhone report for ZIP code 02840, Newport, Rhode Island. The app calculates the live Bite Index for the ZIP code you choose.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="forecast">
+      <div class="wrap">
+        <p class="kicker">01 — The report</p>
+        <h2>Read the water before you go.</h2>
+        <p class="intro">Four parts of every BiteChart report: a scientific Bite Index, a forecast for each species, a map with the weather on it, and a three-tap way to log what actually bit.</p>
+        <div class="feature-grid">
+          <article class="card feature">
+            <p class="num">01</p>
+            <h3>Scientific Bite Index</h3>
+            <p>Water temperature, air temperature, tides, barometric pressure, and solunar periods, read as one score. You see the window for the trip in a single number.</p>
+            <ul class="factors visual">
+              <li>Water temperature</li>
+              <li>Air temperature</li>
+              <li>Tides</li>
+              <li>Barometric pressure</li>
+              <li>Solunar periods</li>
+            </ul>
+          </article>
+          <article class="card feature">
+            <p class="num">02</p>
+            <h3>Species-by-Species Forecasts</h3>
+            <p>The same morning is a different bite for every fish. BiteChart retunes the index for the species you are chasing, from lake bass to coastal fish.</p>
+            <ul class="species visual">
+              <li class="is-on">
+                <span class="tag">SB</span>
+                <span><strong>Striped bass</strong><em>Shore sample</em></span>
+                <b>82</b>
+              </li>
+              <li>
+                <span class="tag">BF</span>
+                <span><strong>Bluefish</strong><em>Shore sample</em></span>
+                <b>74</b>
+              </li>
+              <li>
+                <span class="tag">TG</span>
+                <span><strong>Tautog</strong><em>Shore sample</em></span>
+                <b>63</b>
+              </li>
+            </ul>
+          </article>
+          <article class="card feature">
+            <p class="num">03</p>
+            <h3>Interactive Maps with Weather Overlays</h3>
+            <p>Move across the water and keep the weather on the chart. Temperature, wind, and pressure sit on the map with the forecast.</p>
+            <div class="map visual">
+              <svg viewBox="0 0 320 180" aria-hidden="true">
+                <path fill="var(--map-land)" d="M0 0H156C140 36 176 54 146 86C118 114 156 128 128 156C104 178 72 166 36 180H0Z"></path>
+                <path fill="none" stroke="var(--accent)" stroke-opacity="0.5" stroke-width="2" d="M48 170C96 150 130 156 168 124"></path>
+                <circle cx="214" cy="96" r="26" fill="none" stroke="var(--brass)" stroke-opacity="0.8" stroke-dasharray="3 6"></circle>
+                <circle cx="214" cy="96" r="5" fill="var(--brass)"></circle>
+                <path d="M248 34h26" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"></path>
+                <path d="M270 28l8 6-8 6" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+              <ul class="wx">
+                <li>Wind NW 12 kt</li>
+                <li>30.02 in falling</li>
+                <li>Air 48°</li>
+              </ul>
+            </div>
+          </article>
+          <article class="card feature">
+            <p class="num">04</p>
+            <h3>3-Tap Icon Bite Reporting</h3>
+            <p>Log a bite in three taps: a water icon, a species icon, and how hard they bit. The community sees the general area — the lake, bay, or stretch of coast.</p>
+            <ol class="taps visual">
+              <li>
+                <span class="n">1</span>
+                <svg viewBox="0 0 32 32" aria-hidden="true">
+                  <path d="M4 12c2.2 2 4.2 2 6.4 0s4.2-2 6.4 0 4.2 2 6.4 0 4.2-2 6.4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+                  <path d="M4 20c2.2 2 4.2 2 6.4 0s4.2-2 6.4 0 4.2 2 6.4 0 4.2-2 6.4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+                </svg>
+                <span>Water</span>
+              </li>
+              <li>
+                <span class="n">2</span>
+                <svg viewBox="0 0 32 32" aria-hidden="true">
+                  <path d="M6 16c4-6 10-6 14-3l6-4-2 7 2 7-6-4c-4 3-10 3-14-3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+                  <circle cx="12" cy="15.5" r="1" fill="currentColor"></circle>
+                </svg>
+                <span>Species</span>
+              </li>
+              <li class="is-on">
+                <span class="n">3</span>
+                <svg viewBox="0 0 32 32" aria-hidden="true">
+                  <rect x="6" y="18" width="4.5" height="8" rx="1.4" fill="currentColor"></rect>
+                  <rect x="13.8" y="12" width="4.5" height="14" rx="1.4" fill="currentColor"></rect>
+                  <rect x="21.6" y="6" width="4.5" height="20" rx="1.4" fill="currentColor"></rect>
+                </svg>
+                <span>Bite</span>
+              </li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="waters">
+      <div class="wrap">
+        <p class="kicker">02 — The waters</p>
+        <h2>Lakes, shore, and offshore.</h2>
+        <p class="intro">A ZIP code can sit near more than one kind of water. BiteChart keeps the forecast in three modes so the index matches the trip.</p>
+        <div class="mode-grid">
+          <article class="card mode">
+            <p class="num">Lakes</p>
+            <h3>Still water</h3>
+            <p>Inland lakes and reservoirs. Temperature, barometric pressure, and solunar periods lead the index. Tides stay out of the score where the water has none.</p>
+          </article>
+          <article class="card mode">
+            <p class="num">Shore</p>
+            <h3>The edge</h3>
+            <p>Beaches, piers, jetties, bays, and inlets. The tide joins the Bite Index, along with the weather on that stretch of coast.</p>
+          </article>
+          <article class="card mode">
+            <p class="num">Offshore</p>
+            <h3>Outside</h3>
+            <p>US coastal waters, with Captain. The same science, tuned for offshore species and the weather beyond the inlet.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="membership">
+      <div class="wrap">
+        <p class="kicker">03 — Membership</p>
+        <h2>Shoreline, Angler, Captain.</h2>
+        <p class="intro">Start on the free tier. Move up when you want the ad slots gone, or when the day is offshore.</p>
+        <div class="tier-grid">
+          <article class="card tier">
+            <p class="tier-kicker">Free</p>
+            <h3>Shoreline</h3>
+            <p>Lakes and shore forecasts for covered US ZIP codes. A few reserved ad slots sit outside the chart, clear of the Bite Index.</p>
+          </article>
+          <article class="card tier">
+            <p class="tier-kicker">Ad-free</p>
+            <h3>Angler</h3>
+            <p>The same lakes and shore forecasts, with the ad slots removed.</p>
+          </article>
+          <article class="card tier tier-captain">
+            <p class="tier-kicker">Offshore pro</p>
+            <h3>Captain</h3>
+            <p>Everything in Angler, plus Offshore mode for US coastal waters.</p>
+          </article>
+        </div>
+        <p class="tier-note">Apple bills Angler and Captain through the App Store. <a href="support.html#subscriptions">Manage or restore a subscription</a> · <a href="privacy.html">Privacy Policy</a></p>
+      </div>
+    </section>
+
+    <section class="section close">
+      <div class="wrap">
+        <p class="kicker">On the device</p>
+        <h2>Built for iPhone and iPad.</h2>
+        <p class="intro">Check the index, switch modes, and file a report when the water has something to add. Community reports keep to the general area.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <p class="footer-brand">BiteChart</p>
+      <p class="footer-copy">Scientific bite-time forecasts for US lakes, shorelines, and coastal waters. For iPhone and iPad.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+      <p class="legal">© 2026 BiteChart</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

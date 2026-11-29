@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e5f4ef">
+  <meta name="format-detection" content="telephone=no">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("bitechart-theme");
+        var theme = stored === "light" || stored === "dark"
+          ? stored
+          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        var root = document.documentElement;
+        root.setAttribute("data-theme", theme);
+        root.style.colorScheme = theme;
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", theme === "dark" ? "#07141e" : "#e5f4ef");
+      } catch (e) {}
+    })();
+  </script>
+  <title>Privacy Policy — BiteChart</title>
+  <meta name="description" content="Privacy Policy for the BiteChart iPhone and iPad app: ZIP codes, optional location, Apple Sign-In, App Store subscriptions, free-tier ads, community bite reports, and in-app account deletion.">
+  <meta property="og:title" content="Privacy Policy — BiteChart">
+  <meta property="og:description" content="How BiteChart handles location, accounts, subscriptions, ads, and bite reports.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="mask-icon" href="favicon.svg" color="#0b645a">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <img src="favicon.svg" alt="" width="36" height="36">
+        BiteChart
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html#forecast">Forecast</a>
+        <a href="index.html#waters">Waters</a>
+        <a href="index.html#membership">Membership</a>
+        <a href="support.html">Support</a>
+      </nav>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch color theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
+          <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M4.8 4.8l1.6 1.6M17.6 17.6l1.6 1.6M19.2 4.8l-1.6 1.6M6.4 17.6l-1.6 1.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M15.5 3.5a7.8 7.8 0 1 0 5 12.2A8.5 8.5 0 0 1 15.5 3.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="content" class="page" tabindex="-1">
+    <article class="page-wrap prose">
+      <p class="kicker">BiteChart</p>
+      <h1>Privacy Policy</h1>
+      <p class="lede">This policy explains how the BiteChart app for iPhone and iPad, and this website, handle information. BiteChart forecasts fishing for United States lakes, shorelines, and coastal waters.</p>
+      <p class="updated">Last updated <time datetime="2026-11-29">November 29, 2026</time></p>
+
+      <nav class="toc" aria-label="On this page">
+        <a href="#information">Information</a>
+        <a href="#location">Location &amp; ZIP codes</a>
+        <a href="#accounts">Accounts</a>
+        <a href="#purchases">Subscriptions</a>
+        <a href="#advertising">Advertising</a>
+        <a href="#reports">Bite reports</a>
+        <a href="#sharing">Selling &amp; sharing</a>
+        <a href="#deletion">Delete your account</a>
+        <a href="#children">Children</a>
+        <a href="#changes">Changes</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <h2 id="information">Information we collect</h2>
+      <p>BiteChart collects the information needed to build a forecast, keep your membership, and show bite reports you choose to file.</p>
+      <ul>
+        <li><strong>ZIP code.</strong> The place you ask us to forecast. You can type it, or let the app suggest one.</li>
+        <li><strong>Account details.</strong> If you register, we store the email address you provide and a sign-in credential we keep only in a form that cannot be read back as your password. If you use Sign in with Apple, we store the Apple user identifier and the name or email you choose to share.</li>
+        <li><strong>Membership status.</strong> Whether Shoreline, Angler, or Captain is active on your Apple ID, so the app can unlock the right tier.</li>
+        <li><strong>Bite reports.</strong> The water, species icon, bite strength, time, and general water area you submit, tied to your account.</li>
+        <li><strong>App preferences.</strong> Choices such as the water mode you last used, stored with your account or on the device.</li>
+        <li><strong>Support messages.</strong> What you send from Settings > Support, plus the device and iOS version the app attaches so we can answer.</li>
+      </ul>
+      <p>This website is static. It stores your light or dark choice in local storage on your device. That choice stays on the device and is not sent to BiteChart. The site does not use advertising or analytics cookies.</p>
+
+      <h2 id="location">Location and ZIP codes</h2>
+      <p>BiteChart can forecast from a ZIP code alone. Location Services are optional.</p>
+      <ul>
+        <li>If you allow location, BiteChart uses it while you are using the app to suggest a ZIP code and the waters near you. The permission is When In Use. BiteChart does not ask for background location and does not track your route on the water.</li>
+        <li>You can refuse the permission and type a ZIP code yourself. Forecasts still load.</li>
+        <li>You can change the permission anytime in the iOS Settings app under Privacy &amp; Security > Location Services > BiteChart. Choosing Never leaves ZIP-code lookup in place.</li>
+        <li>A ZIP code selects lakes, shore water, and, where it applies, coastal water for the United States. It is the place the forecast is about.</li>
+      </ul>
+
+      <h2 id="accounts">Accounts and Sign in with Apple</h2>
+      <p>You can register an account or sign in with Apple.</p>
+      <ul>
+        <li>Sign in with Apple gives BiteChart a stable user identifier. If you share your name, we receive it. If you share your email, we receive it. If you hide your email, we receive a private relay address from Apple. We never receive your Apple ID password.</li>
+        <li>An email registration stores the address you enter and a protected credential used only to sign you in.</li>
+        <li>You can delete the account inside the app. The steps are in <a href="#deletion">Deleting your account</a>.</li>
+      </ul>
+
+      <h2 id="purchases">Subscriptions and purchases</h2>
+      <p>Angler and Captain are in-app purchases sold and billed by Apple through the App Store. Shoreline is free.</p>
+      <ul>
+        <li>Payment is charged to your Apple ID. BiteChart receives a transaction identifier and the membership status so the app can turn the tier on. BiteChart does not receive your payment card number, your Apple ID password, or your full billing address.</li>
+        <li>Auto-renewable subscriptions renew until you cancel at least 24 hours before the end of the current period. Apple’s standard App Store terms apply, including the rule that any unused part of a free trial is forfeited when a subscription is purchased, if a trial is offered.</li>
+        <li>Manage or cancel a subscription in the iOS Settings app under your name, then Subscriptions. Restoring a purchase uses Restore Purchases inside BiteChart. Details are on the <a href="support.html#subscriptions">support page</a>.</li>
+        <li>Deleting your BiteChart account does not cancel an Apple subscription. Cancel that with Apple.</li>
+      </ul>
+
+      <h2 id="advertising">Advertising on the free tier</h2>
+      <p>Shoreline, the free membership, may show advertisements in reserved slots kept outside the Bite Index chart. Angler and Captain do not show ads.</p>
+      <ul>
+        <li>Slots are part of the layout. BiteChart does not cover the forecast with full-screen ads.</li>
+        <li>An ad request can include general device information, language, and a coarse region so a slot can load. BiteChart does not send your exact GPS coordinates, your saved ZIP codes, or your bite reports to an advertiser.</li>
+        <li>BiteChart does not sell personal information and does not ask to track you across other companies’ apps or websites.</li>
+      </ul>
+
+      <h2 id="reports">Community bite reports</h2>
+      <p>Bite reports are optional. BiteChart files one when you finish the three taps: water, species icon, and bite strength.</p>
+      <ul>
+        <li>A published report shows a general water area, such as a named lake, bay, or coastal stretch tied to the ZIP code or a coarsened area. It shows the species icon, the bite strength, and the time.</li>
+        <li>The exact coordinates of a private spot are not part of the community report. BiteChart does not publish a secret GPS pin.</li>
+        <li>Reports are stored with the account that filed them and are removed from the board when that account is deleted. BiteChart does not control a copy someone saved outside the app.</li>
+      </ul>
+
+      <h2 id="sharing">How we use information, and what we do not sell</h2>
+      <p>We use this information to produce forecasts, run your account and membership, show community reports, fill free-tier ad slots as described above, and answer support requests.</p>
+      <p>BiteChart does not sell personal information. BiteChart does not share personal information for cross-context behavioral advertising.</p>
+      <p>We share information only in these cases:</p>
+      <ul>
+        <li><strong>Apple,</strong> for Sign in with Apple and for App Store purchases and subscriptions.</li>
+        <li><strong>An advertising partner,</strong> limited to filling a Shoreline ad slot, and never with your exact location or bite-report details.</li>
+        <li><strong>Other anglers,</strong> who can see the general-area bite reports you choose to submit.</li>
+        <li><strong>When the law requires it,</strong> such as a valid legal request, or to protect the security of the service.</li>
+      </ul>
+      <p>Depending on where you live, you may have the right to access or correct your information, or to object to certain uses. Delete Account covers deletion. For access or a correction, write from Settings > Support in the app, or through the <a href="support.html#contact">support page</a>.</p>
+
+      <h2 id="deletion">Deleting your account</h2>
+      <p>You can delete your BiteChart account in the app. This website is static and cannot delete an account. You do not have to email support to start deletion.</p>
+      <div class="callout">
+        <p><strong>In BiteChart, open:</strong></p>
+        <ol class="path">
+          <li>Settings</li>
+          <li>Account</li>
+          <li>Delete Account</li>
+        </ol>
+        <ol>
+          <li>Open BiteChart on your iPhone or iPad and sign in.</li>
+          <li>Open Settings.</li>
+          <li>Tap Account.</li>
+          <li>Tap Delete Account and confirm.</li>
+        </ol>
+      </div>
+      <p>Confirmation deletes the BiteChart account and the personal information tied to it. That includes your profile, the sign-in details BiteChart stores, ZIP codes saved on the account, preferences stored with the account, and bite reports filed with the account. Those reports come off the community board.</p>
+      <p>An active App Store subscription is billed by Apple and is not canceled by account deletion. Cancel it in the iOS Settings app under your name, then Subscriptions, before or after you delete the account. Apple keeps its own transaction records under Apple’s policies.</p>
+      <p>If you cannot reach the account screen, contact support and ask for deletion. We will delete the account after we confirm it is yours. The in-app Delete Account control remains the way to delete an account yourself.</p>
+      <p>We delete account information after the request is confirmed, except where we must keep a limited record for security, fraud prevention, or a legal duty. We do not keep your profile or your community reports for that purpose.</p>
+
+      <h2 id="children">Children</h2>
+      <p>BiteChart is a general-audience fishing app and is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has created an account, contact us through <a href="support.html#contact">Support</a> and we will delete it.</p>
+
+      <h2 id="changes">Changes to this policy</h2>
+      <p>If we change how BiteChart handles personal information, we will update this page and the date above. Material changes will also be noted in the app.</p>
+
+      <h2 id="contact">Contact</h2>
+      <p>Questions about this policy or your information can go through <a href="support.html#contact">BiteChart Support</a>. For account and membership questions, Settings > Support in the app is the private path. Include your device and iOS version, and leave out passwords and full payment numbers.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <p class="footer-brand">BiteChart</p>
+      <p class="footer-copy">Scientific bite-time forecasts for US lakes, shorelines, and coastal waters. For iPhone and iPad.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="support.html">Support</a>
+        <a href="privacy.html" aria-current="page">Privacy Policy</a>
+      </nav>
+      <p class="legal">© 2026 BiteChart</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
