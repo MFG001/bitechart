@@ -236,7 +236,7 @@ svg {
 }
 
 .brand-mark {
-  width: 54px;
+  width: 68px;
   height: auto;
   display: block;
   flex: none;
@@ -463,7 +463,7 @@ summary:focus-visible {
 }
 
 .device-mark {
-  width: 36px;
+  width: 46px;
   height: auto;
   display: block;
   flex: none;
