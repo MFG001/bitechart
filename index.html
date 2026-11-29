@@ -155,7 +155,7 @@
                 <li>
                   <span class="n">2</span>
                   <svg viewBox="0 0 32 32" aria-hidden="true">
-                    <path d="M6 16c4-6 10-6 14-3l6-4-2 7 2 7-6-4c-4 3-10 3-14-3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+                    <path d="M5 16c0-4.2 5.2-7 10.4-5.4l7.2-4.2-1.8 6.4 1.8 7.2-7.2-4.2C10.2 18 5 16.6 5 16z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"></path>
                     <circle cx="12" cy="15.5" r="1" fill="currentColor"></circle>
                   </svg>
                   <span>Species</span>
@@ -232,12 +232,12 @@
                 <path d="M248 34h26" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"></path>
                 <path d="M270 28l8 6-8 6" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
               </svg>
-              <ul class="wx">
-                <li>Wind NW 12 kt</li>
-                <li>30.02 in falling</li>
-                <li>Air 48°</li>
-              </ul>
             </div>
+            <ul class="wx">
+              <li>Wind NW 12 kt</li>
+              <li>30.02 in falling</li>
+              <li>Air 48°</li>
+            </ul>
           </article>
           <article class="card feature">
             <p class="num">04</p>
@@ -255,7 +255,7 @@
               <li>
                 <span class="n">2</span>
                 <svg viewBox="0 0 32 32" aria-hidden="true">
-                  <path d="M6 16c4-6 10-6 14-3l6-4-2 7 2 7-6-4c-4 3-10 3-14-3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+                  <path d="M5 16c0-4.2 5.2-7 10.4-5.4l7.2-4.2-1.8 6.4 1.8 7.2-7.2-4.2C10.2 18 5 16.6 5 16z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"></path>
                   <circle cx="12" cy="15.5" r="1" fill="currentColor"></circle>
                 </svg>
                 <span>Species</span>
@@ -294,7 +294,7 @@
           <article class="card mode">
             <p class="num">Offshore</p>
             <h3>Outside</h3>
-            <p>US coastal waters, with Captain. The same science, tuned for offshore species and the weather beyond the inlet.</p>
+            <p>US coastal waters, with Pro. Full offshore telemetry, tuned for species and weather beyond the inlet.</p>
           </article>
         </div>
       </div>
@@ -303,26 +303,84 @@
     <section class="section" id="membership">
       <div class="wrap">
         <p class="kicker">03 — Membership</p>
-        <h2>Shoreline, Angler, Captain.</h2>
-        <p class="intro">Start on the free tier. Move up when you want the ad slots gone, or when the day is offshore.</p>
+        <h2>Basic, Angler, Pro.</h2>
+        <p class="intro">Basic is free, with clean ad placements kept outside the chart. Angler and Pro are Early Adopter Pricing: Angler is $1.99 a month for an ad-free reading, expanded forecasts, and map overlays. Pro is $4.99 a month and adds full offshore telemetry, an extended forecast planner, every weather and marine overlay, and priority alerts.</p>
         <div class="tier-grid">
           <article class="card tier">
             <p class="tier-kicker">Free</p>
-            <h3>Shoreline</h3>
-            <p>Lakes and shore forecasts for covered US ZIP codes. A few reserved ad slots sit outside the chart, clear of the Bite Index.</p>
+            <h3>Basic</h3>
+            <p>The core Bite Index for covered US ZIP codes, with clean ad placements set apart from the chart.</p>
           </article>
           <article class="card tier">
-            <p class="tier-kicker">Ad-free</p>
+            <p class="tier-kicker">Early Adopter Pricing</p>
+            <p class="tier-price">$1.99/month</p>
             <h3>Angler</h3>
-            <p>The same lakes and shore forecasts, with the ad slots removed.</p>
+            <p>Ad-free. Expanded forecasts, map overlays, and bait and lure recommendations matched to the species and the conditions.</p>
           </article>
-          <article class="card tier tier-captain">
-            <p class="tier-kicker">Offshore pro</p>
-            <h3>Captain</h3>
-            <p>Everything in Angler, plus Offshore mode for US coastal waters.</p>
+          <article class="card tier tier-pro">
+            <p class="tier-kicker">Early Adopter Pricing</p>
+            <p class="tier-price">$4.99/month</p>
+            <h3>Pro</h3>
+            <p>Ad-free, with full offshore telemetry, the extended forecast planner, all weather and marine overlays, and priority alerts.</p>
           </article>
         </div>
-        <p class="tier-note">Apple bills Angler and Captain through the App Store. <a href="support.html#subscriptions">Manage or restore a subscription</a> · <a href="privacy.html">Privacy Policy</a></p>
+        <div class="compare" role="table" aria-label="Basic, Angler, and Pro compared">
+          <div class="compare-row compare-head" role="row">
+            <div role="columnheader">Included</div>
+            <div role="columnheader">Basic</div>
+            <div role="columnheader">Angler<span class="early">Early Adopter Pricing</span></div>
+            <div role="columnheader">Pro<span class="early">Early Adopter Pricing</span></div>
+          </div>
+          <div class="compare-row" role="row">
+            <div role="rowheader">Monthly price</div>
+            <div role="cell" data-tier="Basic">Free</div>
+            <div role="cell" data-tier="Angler">$1.99/month<span class="price-early">Early Adopter Pricing</span></div>
+            <div role="cell" data-tier="Pro">$4.99/month<span class="price-early">Early Adopter Pricing</span></div>
+          </div>
+          <div class="compare-row" role="row">
+            <div role="rowheader">Advertising</div>
+            <div role="cell" data-tier="Basic">Clean placements</div>
+            <div role="cell" data-tier="Angler">Ad-free</div>
+            <div role="cell" data-tier="Pro">Ad-free</div>
+          </div>
+          <div class="compare-row" role="row">
+            <div role="rowheader">Forecasts</div>
+            <div role="cell" data-tier="Basic">Core Bite Index</div>
+            <div role="cell" data-tier="Angler">Expanded forecasts</div>
+            <div role="cell" data-tier="Pro">Expanded forecasts</div>
+          </div>
+          <div class="compare-row" role="row">
+            <div role="rowheader">Bait &amp; lure recommendations</div>
+            <div role="cell" data-tier="Basic"><span class="sr-only">Not included</span><span aria-hidden="true">—</span></div>
+            <div role="cell" data-tier="Angler">Species- and condition-matched bait and rigs</div>
+            <div role="cell" data-tier="Pro">Species- and condition-matched bait and rigs</div>
+          </div>
+          <div class="compare-row" role="row">
+            <div role="rowheader">Map overlays</div>
+            <div role="cell" data-tier="Basic"><span class="sr-only">Not included</span><span aria-hidden="true">—</span></div>
+            <div role="cell" data-tier="Angler">Map overlays</div>
+            <div role="cell" data-tier="Pro">All weather and marine overlays</div>
+          </div>
+          <div class="compare-row" role="row">
+            <div role="rowheader">Offshore telemetry</div>
+            <div role="cell" data-tier="Basic"><span class="sr-only">Not included</span><span aria-hidden="true">—</span></div>
+            <div role="cell" data-tier="Angler"><span class="sr-only">Not included</span><span aria-hidden="true">—</span></div>
+            <div role="cell" data-tier="Pro">Full offshore telemetry</div>
+          </div>
+          <div class="compare-row" role="row">
+            <div role="rowheader">Forecast planner</div>
+            <div role="cell" data-tier="Basic"><span class="sr-only">Not included</span><span aria-hidden="true">—</span></div>
+            <div role="cell" data-tier="Angler"><span class="sr-only">Not included</span><span aria-hidden="true">—</span></div>
+            <div role="cell" data-tier="Pro">Extended planner</div>
+          </div>
+          <div class="compare-row" role="row">
+            <div role="rowheader">Alerts</div>
+            <div role="cell" data-tier="Basic"><span class="sr-only">Not included</span><span aria-hidden="true">—</span></div>
+            <div role="cell" data-tier="Angler"><span class="sr-only">Not included</span><span aria-hidden="true">—</span></div>
+            <div role="cell" data-tier="Pro">Priority alerts</div>
+          </div>
+        </div>
+        <p class="tier-note">Apple bills Angler at $1.99 a month and Pro at $4.99 a month, at Early Adopter Pricing. <a href="support.html#subscriptions">Manage or restore a subscription</a> · <a href="privacy.html">Privacy Policy</a></p>
       </div>
     </section>
 

@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img">
   <title>BiteChart</title>
   <rect width="64" height="64" rx="16" fill="#0b645a"/>
-  <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="14.8" fill="none" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1.5"/>
-  <path d="M12 48h40" fill="none" stroke="#e9fff8" stroke-opacity="0.4" stroke-width="2" stroke-linecap="round"/>
-  <path d="M13 43C20 43 22 28 30 27C38 26 39 41 47 41C53 41 55 34 57 31" fill="none" stroke="#f4fffb" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="30" cy="27" r="3.3" fill="#f3d7a2"/>
+  <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="14.8" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M17 32c0-9 11-13 21-8l12-8-4 16 4 16-12-8c-10 5-21 1-21-8z" fill="none" stroke="#f4fffb" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="26" cy="31" r="1.7" fill="#f4fffb"/>
 </svg>
