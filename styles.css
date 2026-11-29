@@ -881,6 +881,32 @@ summary:focus-visible {
   font-weight: 600;
 }
 
+.tier-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+
+.tier-list li {
+  position: relative;
+  padding-left: 14px;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.tier-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 6px;
+  height: 2px;
+  background: var(--brass);
+}
+
 .tier-kicker {
   color: var(--brass-ink);
   font-size: 0.75rem;
@@ -914,6 +940,15 @@ summary:focus-visible {
 
 .price-early {
   display: none;
+}
+
+.cell-note {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--ink-soft);
 }
 
 .tier-pro {
