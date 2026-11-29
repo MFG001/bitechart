@@ -10,7 +10,7 @@ GitHub Pages can serve this repository directly from the `main` branch. There is
 - `support.html` — App Store support and FAQ
 - `privacy.html` — privacy policy, including in-app account deletion
 
-Shared files: `styles.css`, `script.js`, and `favicon.svg`. Fraunces and Outfit are included under the SIL Open Font License (`fonts/`).
+Shared files: `styles.css`, `script.js`, and `favicon.svg`. Headings use Outfit and body text uses Inter, both loaded from Google Fonts.
 
 ## GitHub Pages
 
