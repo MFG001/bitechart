@@ -226,7 +226,7 @@ svg {
 .brand:visited {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   color: var(--ink);
   text-decoration: none;
   font-family: var(--font-display);
@@ -235,11 +235,12 @@ svg {
   letter-spacing: -0.03em;
 }
 
-.brand img {
-  width: 36px;
-  height: 36px;
-  border-radius: 10px;
-  box-shadow: var(--chip-shadow);
+.brand-mark {
+  width: 54px;
+  height: auto;
+  display: block;
+  flex: none;
+  color: var(--ink);
 }
 
 .nav {
@@ -456,15 +457,17 @@ summary:focus-visible {
 .device-name {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   font-family: var(--font-display);
   font-weight: 620;
 }
 
-.device-name img {
-  width: 22px;
-  height: 22px;
-  border-radius: 6px;
+.device-mark {
+  width: 36px;
+  height: auto;
+  display: block;
+  flex: none;
+  color: var(--ink);
 }
 
 .zip {
