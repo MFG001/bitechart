@@ -265,22 +265,30 @@
             <p>Turn radar on and watch the cells move. Your GPS pin stays on the device and off the public board.</p>
             <div class="radar visual" aria-hidden="true">
               <div class="radar-top">
-                <span class="radar-switch is-on"><i></i>Radar</span>
-                <span class="pin-note">Private GPS pin</span>
+                <span class="radar-switch is-on"><i></i>Radar: ON</span>
+                <span class="pin-note">On-device only</span>
               </div>
               <div class="radar-map">
-                <svg viewBox="0 0 320 150" aria-hidden="true">
-                  <path fill="var(--map-land)" d="M0 0H148C132 28 168 48 140 78C112 108 150 122 124 150H0Z"></path>
-                  <ellipse class="cell cell-light" cx="188" cy="46" rx="28" ry="16"></ellipse>
-                  <ellipse class="cell cell-mod" cx="214" cy="78" rx="22" ry="14"></ellipse>
-                  <ellipse class="cell cell-heavy" cx="246" cy="62" rx="16" ry="12"></ellipse>
-                  <ellipse class="cell cell-severe" cx="236" cy="104" rx="12" ry="9"></ellipse>
+                <svg viewBox="0 0 360 190" aria-hidden="true">
+                  <rect width="360" height="190" fill="var(--map-water)"></rect>
+                  <path fill="var(--map-land)" d="M0 78C28 70 52 96 78 118C98 136 86 164 118 190H0Z"></path>
+                  <path fill="var(--map-land)" d="M0 190H150C132 168 108 156 86 142C64 128 48 150 18 156C8 158 0 168 0 190Z"></path>
+                  <rect x="108" y="124" width="78" height="7" rx="2" fill="#8d7a62"></rect>
+                  <text class="map-name" x="14" y="146">Newport</text>
+                  <text class="map-note" x="112" y="116">North Jetty</text>
+                  <text class="map-water-name" x="196" y="28">Narragansett Bay</text>
+                  <text class="map-note" x="330" y="18">N</text>
+                  <ellipse class="cell cell-light" cx="210" cy="58" rx="34" ry="16"></ellipse>
+                  <ellipse class="cell cell-mod" cx="248" cy="78" rx="22" ry="14"></ellipse>
+                  <ellipse class="cell cell-heavy" cx="286" cy="64" rx="16" ry="12"></ellipse>
+                  <ellipse class="cell cell-severe" cx="268" cy="108" rx="14" ry="10"></ellipse>
                 </svg>
-                <span class="gps-pin" title="Private on-device pin"></span>
+                <span class="gps-pin"></span>
+                <span class="gps-callout">Private Pin · North Jetty · On-device only</span>
               </div>
               <div class="scrubber">
                 <span class="play" aria-hidden="true"></span>
-                <span class="stamp">6:40 AM</span>
+                <span class="stamp">Pause · Wed 6:40 AM</span>
                 <span class="track"><span></span></span>
               </div>
               <ul class="legend">
@@ -295,15 +303,21 @@
             <p class="num">04</p>
             <h3>7-day best-time trip planner</h3>
             <p>The week is scanned for your saved spot and target species. One morning is marked as the window to keep.</p>
+            <p class="axis-label">Bite Index · 0–100</p>
             <ol class="week visual" aria-hidden="true">
-              <li><span>Mon</span><b>61</b></li>
-              <li><span>Tue</span><b>70</b></li>
-              <li class="is-best"><span>Wed</span><b>84</b><em>6:20 AM</em></li>
-              <li><span>Thu</span><b>66</b></li>
-              <li><span>Fri</span><b>58</b></li>
-              <li><span>Sat</span><b>73</b></li>
-              <li><span>Sun</span><b>64</b></li>
+              <li><span class="plot"><span class="bar" style="height:64%"></span></span><b>64</b><span>Mon</span></li>
+              <li><span class="plot"><span class="bar" style="height:71%"></span></span><b>71</b><span>Tue</span></li>
+              <li class="is-best"><span class="plot"><span class="bar" style="height:88%"></span></span><b>88</b><span>Wed</span></li>
+              <li><span class="plot"><span class="bar" style="height:79%"></span></span><b>79</b><span>Thu</span></li>
+              <li><span class="plot"><span class="bar" style="height:54%"></span></span><b>54</b><span>Fri</span></li>
+              <li><span class="plot"><span class="bar" style="height:68%"></span></span><b>68</b><span>Sat</span></li>
+              <li><span class="plot"><span class="bar" style="height:82%"></span></span><b>82</b><span>Sun</span></li>
             </ol>
+            <p class="best-callout">Best Day: Wed · 88 · 6:30–9:15 AM</p>
+            <aside class="bite-summary">
+              <p class="micro">Bite Summary</p>
+              <p>Wednesday peaks at 88 from 6:30–9:15 AM on a rising tide.</p>
+            </aside>
           </article>
         </div>
       </div>
