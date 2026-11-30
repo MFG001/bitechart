@@ -650,6 +650,12 @@ html[data-view="advertise"] [data-view="advertise"] {
   gap: 8px 12px;
 }
 
+.score-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
 .score-row strong {
   display: block;
   font-family: var(--font-display);
@@ -658,6 +664,86 @@ html[data-view="advertise"] [data-view="advertise"] {
   line-height: 0.85;
   letter-spacing: -0.045em;
   font-variant-numeric: tabular-nums;
+}
+
+.rate {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.rate-prime {
+  background: #0b2232;
+  color: #d9f4ee;
+}
+
+:root[data-theme="dark"] .rate-prime {
+  background: #d9f4ee;
+  color: #0b2232;
+}
+
+.bite-scale {
+  margin-top: 12px;
+}
+
+.bite-scale .micro {
+  margin: 0 0 8px;
+}
+
+.bite-scale-page {
+  max-width: 42rem;
+  margin: 0 0 22px;
+}
+
+.scale-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.band {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  min-height: 38px;
+  padding: 4px 2px;
+  border-radius: 10px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: center;
+}
+
+.band span {
+  font-size: 0.68rem;
+  letter-spacing: 0.03em;
+}
+
+.band-slow { background: #d7e4e6; color: #1a3640; }
+.band-fair { background: #f3e2c0; color: #6d4c14; }
+.band-good { background: #b7e6d8; color: #0b4f48; }
+.band-prime { background: #0b2232; color: #d9f4ee; }
+
+:root[data-theme="dark"] .band-slow { background: #1b333c; color: #d5ebe6; }
+:root[data-theme="dark"] .band-fair { background: #3e3422; color: #f3e0b4; }
+:root[data-theme="dark"] .band-good { background: #143f3a; color: #b6f6e4; }
+:root[data-theme="dark"] .band-prime { background: #d9f4ee; color: #0b2232; }
+
+.scale-note {
+  margin: 8px 0 0;
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+  line-height: 1.4;
 }
 
 .score-kicker {
