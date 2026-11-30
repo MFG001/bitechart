@@ -75,6 +75,16 @@
   window.addEventListener("hashchange", showView);
   showView();
 
+  document.addEventListener("click", function (event) {
+    var step = event.target.closest(".taps li");
+    if (!step) return;
+    var list = step.parentNode;
+    if (!list || !list.classList.contains("taps")) return;
+    var steps = list.querySelectorAll("li");
+    for (var i = 0; i < steps.length; i++) steps[i].classList.remove("is-on");
+    step.classList.add("is-on");
+  });
+
   var media = window.matchMedia("(prefers-color-scheme: dark)");
   function onSystemChange() {
     if (!readStored()) apply(systemTheme());
