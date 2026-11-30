@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 56" role="img">
+  <title>BiteChart</title>
+  <style>
+    path { fill: #102a32; }
+    @media (prefers-color-scheme: dark) {
+      path { fill: #e7f6f2; }
+    }
+  </style>
+  <path fill-rule="evenodd" d="M4 28C18 12 55 6 108 14C122 18 128 22 130 24L156 5L138 28L156 51L130 32C122 36 108 42 90 46C55 52 18 44 4 28ZM15.2 25.4m-2.15 0a2.15 2.15 0 1 0 4.3 0a2.15 2.15 0 1 0-4.3 0Z"/>
+</svg>
