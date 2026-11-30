@@ -27,6 +27,8 @@
   --foam: #b7e6da;
   --link: #08584f;
   --header-bg: rgba(229, 244, 239, 0.86);
+  --tile: #0b2232;
+  --tile-fish: #d9f4ee;
   --grid: rgba(16, 70, 66, 0.05);
   --glow-a: rgba(255, 255, 255, 0.92);
   --glow-b: rgba(110, 190, 170, 0.28);
@@ -70,6 +72,8 @@
   --foam: #1b4f4c;
   --link: #9af6e0;
   --header-bg: rgba(7, 20, 30, 0.84);
+  --tile: #d9f4ee;
+  --tile-fish: #0b2232;
   --grid: rgba(150, 220, 200, 0.05);
   --glow-a: rgba(30, 110, 100, 0.28);
   --glow-b: rgba(40, 90, 140, 0.2);
@@ -213,34 +217,42 @@ svg {
 .brand,
 .brand:visited {
   display: inline-flex;
-  align-items: flex-start;
-  gap: 12px;
+  align-items: center;
+  gap: 10px;
   color: var(--ink);
   text-decoration: none;
   font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 1.28rem;
-  letter-spacing: -0.03em;
+}
+
+.brand-tile {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--tile);
+  display: grid;
+  place-items: center;
+  flex: none;
 }
 
 .brand-mark {
-  width: 32px;
+  width: 26px;
   height: auto;
   display: block;
-  flex: none;
-  color: var(--ink);
-  margin-top: calc((1.28rem - 32px * 56 / 160) / 2);
+  color: var(--tile-fish);
 }
 
 .brand-lockup {
   display: flex;
   flex-direction: column;
-  gap: 3px;
+  gap: 2px;
   min-width: 0;
 }
 
 .brand-name {
+  font-weight: 800;
+  font-size: 20px;
   line-height: 1;
+  letter-spacing: -0.03em;
 }
 
 .catchphrase {
