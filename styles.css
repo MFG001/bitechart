@@ -814,6 +814,24 @@ html[data-view="advertise"] [data-view="advertise"] {
   color: var(--accent);
 }
 
+.radar-shot {
+  margin: 4px 0 0;
+}
+
+.radar-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: #e7f3f6;
+}
+
+:root[data-theme="dark"] .radar-shot img {
+  border-color: var(--line);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35);
+}
+
 .radar-top,
 .scrubber,
 .legend {

@@ -263,41 +263,9 @@
             <p class="num">03</p>
             <h3>Map &amp; live radar</h3>
             <p>Turn radar on and watch the cells move. Your GPS pin stays on the device and off the public board.</p>
-            <div class="radar visual" aria-hidden="true">
-              <div class="radar-top">
-                <span class="radar-switch is-on"><i></i>Radar: ON</span>
-                <span class="pin-note">On-device only</span>
-              </div>
-              <div class="radar-map">
-                <svg viewBox="0 0 360 190" aria-hidden="true">
-                  <rect width="360" height="190" fill="var(--map-water)"></rect>
-                  <path fill="var(--map-land)" d="M0 78C28 70 52 96 78 118C98 136 86 164 118 190H0Z"></path>
-                  <path fill="var(--map-land)" d="M0 190H150C132 168 108 156 86 142C64 128 48 150 18 156C8 158 0 168 0 190Z"></path>
-                  <rect x="108" y="124" width="78" height="7" rx="2" fill="#8d7a62"></rect>
-                  <text class="map-name" x="14" y="146">Newport</text>
-                  <text class="map-note" x="112" y="116">North Jetty</text>
-                  <text class="map-water-name" x="196" y="28">Narragansett Bay</text>
-                  <text class="map-note" x="330" y="18">N</text>
-                  <ellipse class="cell cell-light" cx="210" cy="58" rx="34" ry="16"></ellipse>
-                  <ellipse class="cell cell-mod" cx="248" cy="78" rx="22" ry="14"></ellipse>
-                  <ellipse class="cell cell-heavy" cx="286" cy="64" rx="16" ry="12"></ellipse>
-                  <ellipse class="cell cell-severe" cx="268" cy="108" rx="14" ry="10"></ellipse>
-                </svg>
-                <span class="gps-pin"></span>
-                <span class="gps-callout">Private Pin · North Jetty · On-device only</span>
-              </div>
-              <div class="scrubber">
-                <span class="play" aria-hidden="true"></span>
-                <span class="stamp">Pause · Wed 6:40 AM</span>
-                <span class="track"><span></span></span>
-              </div>
-              <ul class="legend">
-                <li><i class="cell-light"></i>Light</li>
-                <li><i class="cell-mod"></i>Moderate</li>
-                <li><i class="cell-heavy"></i>Heavy</li>
-                <li><i class="cell-severe"></i>Severe</li>
-              </ul>
-            </div>
+            <figure class="radar-shot">
+              <img src="assets/live-radar-app.png" width="1880" height="860" alt="BiteChart live radar over the Florida coast. Radar is on, fish pins mark the water, and the coordinates, play bar, and Light to Severe legend are visible.">
+            </figure>
           </article>
           <article class="card feature">
             <p class="num">04</p>
