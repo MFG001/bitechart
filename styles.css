@@ -726,6 +726,11 @@ html[data-view="advertise"] [data-view="advertise"] {
   justify-content: center;
   align-items: stretch;
   gap: 8px;
+  margin-bottom: 0;
+}
+
+.device .factors + .micro {
+  margin-top: 36px;
 }
 
 .device .factors li {
@@ -1505,7 +1510,7 @@ section[id] {
   .stage {
     grid-template-columns: minmax(0, 1.35fr) minmax(240px, 0.78fr);
     align-items: end;
-    gap: 18px;
+    gap: 28px;
   }
 
   .footer-grid {
