@@ -573,6 +573,21 @@ html[data-view="advertise"] [data-view="advertise"] {
   color: var(--ink);
 }
 
+.tier-tag {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  min-height: 28px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--brass-wash);
+  color: var(--brass-ink);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+
 .zip {
   display: inline-flex;
   align-items: center;
