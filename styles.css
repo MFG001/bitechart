@@ -213,7 +213,7 @@ svg {
 .brand,
 .brand:visited {
   display: inline-flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 12px;
   color: var(--ink);
   text-decoration: none;
@@ -229,6 +229,7 @@ svg {
   display: block;
   flex: none;
   color: var(--ink);
+  margin-top: calc((1.28rem - 32px * 56 / 160) / 2);
 }
 
 .brand-lockup {
