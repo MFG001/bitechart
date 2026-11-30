@@ -15,6 +15,7 @@
         var root = document.documentElement;
         root.setAttribute("data-theme", theme);
         root.style.colorScheme = theme;
+        root.setAttribute("data-view", "support");
       } catch (e) {}
     })();
   </script>
@@ -35,7 +36,7 @@
   <a class="skip" href="#content">Skip to content</a>
   <header class="site-header">
     <div class="wrap bar">
-      <a class="brand" href="index.html">
+      <a class="brand" href="index.html#home">
         <span class="brand-tile">
           <svg class="brand-mark" viewBox="0 0 160 56" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M4 28C18 12 55 6 108 14C122 18 128 22 130 24L156 5L138 28L156 51L130 32C122 36 108 42 90 46C55 52 18 44 4 28ZM15.2 25.4m-2.15 0a2.15 2.15 0 1 0 4.3 0a2.15 2.15 0 1 0-4.3 0Z"/></svg>
         </span>
@@ -46,7 +47,7 @@
       </a>
       <nav class="nav" aria-label="Primary">
         <a href="index.html#features">Features</a>
-        <a href="index.html#waters">Coverage</a>
+        <a href="index.html#coverage">Coverage</a>
         <a href="index.html#membership">Membership</a>
         <a href="index.html#advertise">Advertise</a>
         <a href="support.html" aria-current="page">Support</a>

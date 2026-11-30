@@ -42,6 +42,39 @@
     apply(next);
   });
 
+  var viewMap = {
+    features: "features",
+    forecast: "features",
+    "on-the-water": "features",
+    coverage: "coverage",
+    waters: "coverage",
+    membership: "membership",
+    advertise: "advertise"
+  };
+
+  function viewFromHash() {
+    var hash = (location.hash || "").replace(/^#/, "");
+    return Object.prototype.hasOwnProperty.call(viewMap, hash) ? viewMap[hash] : "home";
+  }
+
+  function showView() {
+    if (!document.querySelector("[data-view]")) return;
+    var view = viewFromHash();
+    root.setAttribute("data-view", view);
+    var links = document.querySelectorAll(".nav a[data-nav], .brand[data-nav]");
+    for (var i = 0; i < links.length; i++) {
+      if (links[i].getAttribute("data-nav") === view) links[i].setAttribute("aria-current", "page");
+      else links[i].removeAttribute("aria-current");
+    }
+    var hash = (location.hash || "").replace(/^#/, "");
+    var target = hash ? document.getElementById(hash) : null;
+    if ((hash === "forecast" || hash === "on-the-water") && target) target.scrollIntoView();
+    else window.scrollTo(0, 0);
+  }
+
+  window.addEventListener("hashchange", showView);
+  showView();
+
   var media = window.matchMedia("(prefers-color-scheme: dark)");
   function onSystemChange() {
     if (!readStored()) apply(systemTheme());

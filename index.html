@@ -15,6 +15,17 @@
         var root = document.documentElement;
         root.setAttribute("data-theme", theme);
         root.style.colorScheme = theme;
+        var hash = (location.hash || "").replace(/^#/, "");
+        var views = {
+          features: "features",
+          forecast: "features",
+          "on-the-water": "features",
+          coverage: "coverage",
+          waters: "coverage",
+          membership: "membership",
+          advertise: "advertise"
+        };
+        root.setAttribute("data-view", views[hash] || "home");
       } catch (e) {}
     })();
   </script>
@@ -35,7 +46,7 @@
   <a class="skip" href="#content">Skip to content</a>
   <header class="site-header">
     <div class="wrap bar">
-      <a class="brand" href="index.html">
+      <a class="brand" href="#home" data-nav="home">
         <span class="brand-tile">
           <svg class="brand-mark" viewBox="0 0 160 56" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M4 28C18 12 55 6 108 14C122 18 128 22 130 24L156 5L138 28L156 51L130 32C122 36 108 42 90 46C55 52 18 44 4 28ZM15.2 25.4m-2.15 0a2.15 2.15 0 1 0 4.3 0a2.15 2.15 0 1 0-4.3 0Z"/></svg>
         </span>
@@ -45,11 +56,11 @@
         </span>
       </a>
       <nav class="nav" aria-label="Primary">
-        <a href="#features">Features</a>
-        <a href="#waters">Coverage</a>
-        <a href="#membership">Membership</a>
-        <a href="#advertise">Advertise</a>
-        <a href="support.html">Support</a>
+        <a href="#features" data-nav="features">Features</a>
+        <a href="#coverage" data-nav="coverage">Coverage</a>
+        <a href="#membership" data-nav="membership">Membership</a>
+        <a href="#advertise" data-nav="advertise">Advertise</a>
+        <a href="support.html" data-nav="support">Support</a>
       </nav>
       <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch color theme">
         <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
@@ -64,13 +75,13 @@
   </header>
 
   <main id="content" tabindex="-1">
-    <section class="hero">
+    <section class="hero view" id="home" data-view="home">
       <div class="wrap hero-grid">
-        <div>
+        <div class="hero-copy">
           <p class="kicker">US &amp; coastal waters</p>
           <h1>Know when the bite is on.</h1>
           <p class="catchphrase catchphrase-hero">KNOW WHEN THEY BITE™</p>
-          <p class="lede">BiteChart is the scientific fishing report for iPhone and iPad. Choose a US ZIP code and read lakes, shore, and offshore bite times from water temperature, air temperature, tides, barometric pressure, and solunar periods.</p>
+          <p class="lede">BiteChart is the scientific fishing report for iPhone and iPad. Choose a US ZIP code or GPS coordinates and read lakes, shore, and offshore bite times from water temperature, air temperature, tides, barometric pressure, and solunar periods.</p>
           <dl class="stats">
             <div>
               <dt>Waters</dt>
@@ -78,7 +89,7 @@
             </div>
             <div>
               <dt>Place</dt>
-              <dd>Any US ZIP code</dd>
+              <dd>Any US ZIP code <span class="stat-rest">or GPS coordinates</span></dd>
             </div>
             <div>
               <dt>Devices</dt>
@@ -86,7 +97,7 @@
             </div>
           </dl>
           <div class="hero-actions">
-            <a class="button" href="#forecast">See the forecast</a>
+            <a class="button" href="#forecast" data-nav="features">See the forecast</a>
             <a class="button button-quiet" href="support.html">Support &amp; FAQ</a>
           </div>
         </div>
@@ -188,7 +199,7 @@
       </div>
     </section>
 
-    <section class="section" id="forecast">
+    <section class="section view" id="forecast" data-view="features">
       <div class="wrap">
         <p class="kicker">01 — The report</p>
         <h2>Read the water before you go.</h2>
@@ -284,7 +295,7 @@
       </div>
     </section>
 
-    <section class="section" id="features">
+    <section class="section view" id="features" data-view="features">
       <div class="wrap">
         <p class="kicker">Why switch</p>
         <h2>Why anglers switch to BiteChart.</h2>
@@ -314,7 +325,7 @@
       </div>
     </section>
 
-    <section class="section" id="waters">
+    <section class="section view" id="coverage" data-view="coverage">
       <div class="wrap">
         <p class="kicker">02 — The waters</p>
         <h2>Lakes, shore, and offshore.</h2>
@@ -342,7 +353,7 @@
       </div>
     </section>
 
-    <section class="section" id="on-the-water">
+    <section class="section view" id="on-the-water" data-view="features">
       <div class="wrap">
         <p class="kicker">On the water</p>
         <h2>Built for the boat and the bank.</h2>
@@ -372,7 +383,7 @@
       </div>
     </section>
 
-    <section class="section" id="membership">
+    <section class="section view" id="membership" data-view="membership">
       <div class="wrap">
         <p class="kicker">03 — Membership</p>
         <h2>Basic, Angler, Pro.</h2>
@@ -495,7 +506,7 @@
       </div>
     </section>
 
-    <section class="section" id="advertise">
+    <section class="section view" id="advertise" data-view="advertise">
       <div class="wrap">
         <p class="kicker">04 — Advertise</p>
         <h2>Advertise on BiteChart.</h2>
@@ -563,7 +574,7 @@
       </div>
     </section>
 
-    <section class="section close">
+    <section class="section close view" data-view="home">
       <div class="wrap">
         <p class="kicker">On the device</p>
         <h2>Built for iPhone and iPad.</h2>
