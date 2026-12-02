@@ -1673,13 +1673,14 @@ html[data-view="advertise"] [data-view="advertise"] {
   margin: 0 0 28px;
 }
 
+/* Sample ad: 1:1 copy of ads-web .ad-card / .preview listing (advertise app). */
 .sample-ad {
-  margin: 0 0 28px;
+  margin: 8px 0 36px;
 }
 
 .sample-ad-label {
   width: fit-content;
-  margin: 0 0 14px;
+  margin: 0 0 20px;
   padding: 5px 11px;
   border-radius: 999px;
   border: 1px solid var(--line);
@@ -1694,227 +1695,139 @@ html[data-view="advertise"] [data-view="advertise"] {
 }
 
 .sample-ad-layout {
-  display: grid;
-  gap: 20px;
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
+  gap: 36px 48px;
 }
 
 .sample-phone {
   margin: 0;
-  justify-self: center;
-  width: min(100%, 360px);
+  flex: none;
+  width: 410px; /* 390px iPhone screen + 10px bezel on each side, 1:1 */
+  max-width: 100%;
 }
 
 .sample-phone-bezel {
-  padding: 12px 10px 16px;
-  border-radius: 36px;
+  padding: 12px 10px 14px;
+  border-radius: 40px;
   background: #0b2232;
   box-shadow: var(--shadow-lg);
 }
 
 .sample-phone-screen {
-  padding: 14px 12px 16px;
-  border-radius: 26px;
-  background: #e5f4ef;
-  color: #102a32;
+  width: 390px;
+  max-width: 100%;
+  padding: 16px;
+  border-radius: 28px;
+  background: #d9f4ee;
+  color: #0b2232;
+  font-family: Inter, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.4;
 }
 
-.sample-phone-tab {
-  margin: 0 0 10px;
-  color: #0b645a;
-  font-family: var(--font-display);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
-.sample-listing {
-  padding: 14px;
-  border-radius: 18px;
-  background: #f7fcfa;
-  border: 1px solid rgba(16, 52, 58, 0.12);
-  box-shadow: 0 1px 2px rgba(16, 40, 40, 0.06);
-}
-
-.sample-listing-top {
+/* Exact ads-web preview card: 18px pad, 20px radius, 64px logo, 12px gap. */
+.sample-ad-card {
   display: flex;
   gap: 12px;
   align-items: flex-start;
+  padding: 18px;
+  border-radius: 20px;
+  border: 1px solid rgba(11, 34, 50, 0.14);
+  background: #ffffff;
 }
 
-.sample-logo {
-  width: 56px;
-  height: 56px;
+.sample-ad-logo {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background: #d9f4ee;
+  overflow: hidden;
   flex: none;
-  border-radius: 14px;
 }
 
-.sample-listing-id {
+.sample-ad-logo svg {
+  display: block;
+  width: 64px;
+  height: 64px;
+}
+
+.sample-ad-body {
   min-width: 0;
 }
 
-.sample-badge {
-  width: fit-content;
-  margin: 0 0 4px;
-  padding: 2px 8px;
-  border-radius: 999px;
-  background: rgba(185, 131, 58, 0.16);
-  color: #8a5a16;
-  font-family: var(--font-display);
-  font-size: 0.68rem;
+.sample-ad-body strong {
+  display: block;
+  font-family: Inter, "Segoe UI", sans-serif;
+  font-size: 16px;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.sample-listing h3 {
-  margin: 0 0 4px;
-  font-size: 1.05rem;
-  letter-spacing: -0.03em;
   color: #0b2232;
 }
 
-.sample-meta {
+.sample-ad-body > p {
   margin: 0;
-  color: #4d6a72;
-  font-size: 0.8rem;
-  line-height: 1.35;
-  white-space: nowrap;
+  font-size: 16px;
+  color: #0b2232;
 }
 
-.sample-offer {
-  margin: 12px 0 0;
-  padding: 8px 10px;
-  border-radius: 12px;
-  background: rgba(11, 100, 90, 0.1);
-  color: #08584f;
-  font-weight: 600;
-  font-size: 0.9rem;
-  line-height: 1.35;
+.sample-ad-meta,
+.sample-ad-bait {
+  color: #3d5c56;
+  font-size: 13px;
 }
 
-.sample-stock {
-  margin-top: 12px;
-}
-
-.sample-stock-label {
-  margin: 0 0 8px;
-  color: #4d6a72;
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-
-.sample-stock ul {
+.sample-ad-actions {
   display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
+  gap: 8px;
+  margin-top: 8px;
 }
 
-.sample-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 5px 9px;
-  border-radius: 999px;
-  font-size: 0.78rem;
-  font-weight: 600;
-  line-height: 1.2;
-}
-
-.sample-chip::before {
-  content: "";
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  flex: none;
-}
-
-.sample-chip.is-in {
-  background: rgba(11, 100, 90, 0.12);
-  color: #0b645a;
-}
-
-.sample-chip.is-in::before {
-  background: #0b645a;
-}
-
-.sample-chip.is-low {
-  background: rgba(185, 131, 58, 0.16);
-  color: #8a5a16;
-}
-
-.sample-chip.is-low::before {
-  background: #b9833a;
-}
-
-.sample-updated {
-  margin: 8px 0 0;
-  color: #4d6a72;
-  font-size: 0.75rem;
-}
-
-.sample-btns {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 12px;
-}
-
-.sample-btns span {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 34px;
-  padding: 0 12px;
-  border-radius: 999px;
+.sample-ad-actions span {
   background: #0b2232;
   color: #d9f4ee;
-  font-size: 0.8rem;
-  font-weight: 600;
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-size: 13px;
+  line-height: 1.2;
+  font-weight: 400;
 }
 
-.sample-ad-callouts {
+.sample-ad-notes {
   margin: 0;
   padding: 0;
   list-style: none;
   display: grid;
-  gap: 10px;
+  gap: 16px;
 }
 
-.sample-ad-callouts li {
-  position: relative;
-  padding-left: 14px;
-  color: var(--ink-soft);
-  font-size: 0.98rem;
-  line-height: 1.45;
-}
-
-.sample-ad-callouts li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0.7em;
-  width: 6px;
-  height: 2px;
-  background: var(--brass);
-}
-
-.sample-ad-callouts strong {
+.sample-ad-notes li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   color: var(--ink);
-  font-weight: 650;
+  font-size: 0.98rem;
+  line-height: 1.35;
 }
 
-@media (min-width: 860px) {
-  .sample-ad-layout {
-    grid-template-columns: minmax(260px, 360px) minmax(0, 1fr);
-    gap: 32px;
-    align-items: center;
+.sample-ad-notes li span {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #0b2232;
+  color: #d9f4ee;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+@media (max-width: 439px) {
+  .sample-phone {
+    width: 100%;
   }
 }
 
