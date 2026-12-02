@@ -1639,6 +1639,40 @@ html[data-view="advertise"] [data-view="advertise"] {
   line-height: 1.5;
 }
 
+.ad-points {
+  max-width: 42rem;
+  margin: 0 0 22px;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+
+.ad-points li {
+  position: relative;
+  padding-left: 14px;
+  color: var(--ink-soft);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.ad-points li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.7em;
+  width: 6px;
+  height: 2px;
+  background: var(--brass);
+}
+
+.ad-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 28px;
+}
+
 .audience-grid {
   display: grid;
   gap: 16px;
