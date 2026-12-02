@@ -1980,11 +1980,18 @@ html[data-view="advertise"] [data-view="advertise"] {
 }
 
 @media (max-width: 439px) {
+  .sample-device-iphone .sample-device-bezel {
+    padding: 8px;
+  }
+  .sample-device-iphone .sample-device-screen {
+    padding: 8px;
+  }
   .ad-unit-iphone strong {
     font-size: 0.74rem;
   }
   .ad-unit-iphone .ad-unit-offer {
     font-size: 0.68rem;
+    letter-spacing: -0.01em;
   }
 }
 
