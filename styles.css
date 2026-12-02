@@ -2184,9 +2184,12 @@ section[id] {
     align-items: start;
   }
 
-  .mode-grid,
-  .audience-grid {
+  .mode-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .audience-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .inquiry-grid {
