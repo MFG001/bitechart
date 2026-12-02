@@ -2281,7 +2281,7 @@ html[data-view="advertise"] [data-view="advertise"] {
   margin-top: 28px;
   border: 1px solid var(--line);
   border-radius: 22px;
-  background: var(--specular), var(--card-solid);
+  background: var(--card-solid);
   box-shadow: var(--shadow);
   overflow: hidden;
 }
@@ -2340,8 +2340,21 @@ html[data-view="advertise"] [data-view="advertise"] {
   color: rgba(217, 244, 238, 0.8);
 }
 
-:root[data-theme="dark"] .compare-row > :nth-child(2) {
+.compare-row > :nth-child(1) {
   background: var(--card-solid);
+}
+
+:root[data-theme="dark"] .compare {
+  background: #0d1f2a;
+}
+
+:root[data-theme="dark"] .compare-row > :nth-child(1) {
+  background: #0d1f2a;
+  color: var(--ink);
+}
+
+:root[data-theme="dark"] .compare-row > :nth-child(2) {
+  background: #102636;
 }
 
 :root[data-theme="dark"] .compare-row > :nth-child(3) {
