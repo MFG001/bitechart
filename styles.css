@@ -180,11 +180,16 @@ svg {
   left: 16px;
   top: -48px;
   z-index: 40;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   padding: 10px 14px;
   border-radius: 999px;
   background: var(--accent);
   color: var(--on-accent);
   text-decoration: none;
+  text-align: center;
+  line-height: 1;
 }
 
 .skip:focus {
@@ -289,12 +294,17 @@ svg {
 
 .nav a,
 .nav a:visited {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   color: var(--ink-soft);
   text-decoration: none;
   padding: 8px 12px;
   border-radius: 999px;
   font-weight: 500;
   font-size: 0.95rem;
+  text-align: center;
+  line-height: 1;
 }
 
 .nav a:hover,
@@ -379,11 +389,14 @@ html[data-view="advertise"] [data-view="advertise"] {
 .hero .kicker {
   width: fit-content;
   margin: 0 0 18px;
+  display: inline-flex;
+  align-items: center;
   padding: 8px 14px 8px 12px;
   border-radius: 999px;
   background: var(--card-solid);
   border: 1px solid var(--line);
   line-height: 1;
+  text-align: center;
   box-shadow: var(--chip-shadow);
 }
 
@@ -487,6 +500,8 @@ html[data-view="advertise"] [data-view="advertise"] {
   color: var(--on-accent);
   text-decoration: none;
   font-weight: 600;
+  text-align: center;
+  line-height: 1;
   box-shadow: var(--shadow);
 }
 
@@ -586,6 +601,7 @@ html[data-view="advertise"] [data-view="advertise"] {
 .tier-tag {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   flex: none;
   min-height: 28px;
   padding: 4px 10px;
@@ -596,6 +612,7 @@ html[data-view="advertise"] [data-view="advertise"] {
   font-weight: 700;
   letter-spacing: 0.04em;
   line-height: 1;
+  text-align: center;
 }
 
 .zip {
@@ -607,6 +624,7 @@ html[data-view="advertise"] [data-view="advertise"] {
   font-size: 0.78rem;
   font-weight: 600;
   line-height: 1;
+  text-align: center;
   color: var(--ink-soft);
   background: var(--accent-soft);
   border-radius: 999px;
@@ -630,7 +648,7 @@ html[data-view="advertise"] [data-view="advertise"] {
   text-align: center;
   font-size: 0.75rem;
   font-weight: 600;
-  padding: 8px 4px 7px;
+  padding: 8px 4px;
   border-radius: 18px;
   color: var(--ink-soft);
 }
@@ -694,6 +712,7 @@ html[data-view="advertise"] [data-view="advertise"] {
 .rate {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 4px;
   padding: 3px 7px;
   border-radius: 999px;
@@ -702,6 +721,7 @@ html[data-view="advertise"] [data-view="advertise"] {
   font-weight: 700;
   letter-spacing: 0.02em;
   line-height: 1;
+  text-align: center;
   white-space: nowrap;
 }
 
@@ -844,7 +864,7 @@ html[data-view="advertise"] [data-view="advertise"] {
   justify-content: center;
   min-height: 32px;
   text-align: center;
-  line-height: 1.25;
+  line-height: 1.2;
   font-size: 0.75rem;
   font-weight: 580;
   padding: 6px 8px;
@@ -1263,6 +1283,8 @@ html[data-view="advertise"] [data-view="advertise"] {
   background: var(--accent-soft);
   font-weight: 650;
   font-size: 0.9rem;
+  text-align: center;
+  line-height: 1;
 }
 
 .launch .is-on {
@@ -1559,7 +1581,7 @@ html[data-view="advertise"] [data-view="advertise"] {
   justify-content: center;
   min-height: 34px;
   text-align: center;
-  line-height: 1.25;
+  line-height: 1.2;
   background: var(--accent-soft);
   border-radius: 999px;
   padding: 8px 10px;
@@ -1637,9 +1659,50 @@ html[data-view="advertise"] [data-view="advertise"] {
   color: var(--ink-soft);
 }
 
+.tier-basic {
+  background: #ffffff;
+  border-color: rgba(16, 52, 58, 0.12);
+}
+
+.tier-angler {
+  background: #d9f4ee;
+  border-color: rgba(11, 34, 50, 0.14);
+}
+
 .tier-pro {
+  background: #0b2232;
   border-color: var(--brass);
   box-shadow: var(--shadow-lg);
+  color: #d9f4ee;
+}
+
+.tier-pro .tier-price,
+.tier-pro h3 {
+  color: #f3fffb;
+}
+
+.tier-pro p,
+.tier-pro .tier-list li {
+  color: rgba(217, 244, 238, 0.88);
+}
+
+.tier-pro .tier-list li::before {
+  background: var(--brass);
+}
+
+:root[data-theme="dark"] .tier-basic {
+  background: var(--card-solid);
+  border-color: var(--line);
+}
+
+:root[data-theme="dark"] .tier-angler {
+  background: #1a3f45;
+  border-color: rgba(168, 230, 216, 0.22);
+}
+
+:root[data-theme="dark"] .tier-pro {
+  background: #0b2232;
+  border-color: var(--brass);
 }
 
 .tier-note {
@@ -1692,7 +1755,10 @@ html[data-view="advertise"] [data-view="advertise"] {
 .sample-ad-label {
   width: fit-content;
   margin: 0 0 18px;
-  padding: 5px 11px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 11px;
   border-radius: 999px;
   border: 1px solid var(--line);
   background: var(--card-solid);
@@ -1703,6 +1769,8 @@ html[data-view="advertise"] [data-view="advertise"] {
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
+  text-align: center;
+  line-height: 1;
 }
 
 .sample-devices {
@@ -1782,7 +1850,9 @@ html[data-view="advertise"] [data-view="advertise"] {
 
 .ad-unit-kicker {
   margin: 0;
-  padding: 4px 10px;
+  display: flex;
+  align-items: center;
+  padding: 5px 10px;
   background: #d9f4ee;
   border-bottom: 1px solid rgba(11, 34, 50, 0.1);
   color: #0b2232;
@@ -1791,6 +1861,7 @@ html[data-view="advertise"] [data-view="advertise"] {
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
+  line-height: 1;
 }
 
 .ad-unit-logo {
@@ -1829,6 +1900,7 @@ html[data-view="advertise"] [data-view="advertise"] {
   color: #d9f4ee;
   font-weight: 600;
   line-height: 1;
+  text-align: center;
   white-space: nowrap;
 }
 
@@ -1966,7 +2038,9 @@ html[data-view="advertise"] [data-view="advertise"] {
 .ad-unit-badge {
   display: inline-flex;
   align-items: center;
-  padding: 2px 8px;
+  justify-content: center;
+  padding: 5px 8px 3px; /* optical: Outfit caps sit slightly high */
+
   border-radius: 999px;
   background: rgba(239, 138, 58, 0.18);
   color: #a05010;
@@ -1975,7 +2049,8 @@ html[data-view="advertise"] [data-view="advertise"] {
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  line-height: 1.3;
+  line-height: 1;
+  text-align: center;
 }
 
 .ad-unit-ipad .ad-unit-offer {
@@ -2021,12 +2096,13 @@ html[data-view="advertise"] [data-view="advertise"] {
 .ad-unit-chips span {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 6px;
-  padding: 5px 10px 5px 7px;
+  padding: 5px 9px;
   border-radius: 999px;
   font-size: 0.75rem;
   font-weight: 600;
-  line-height: 1.2;
+  line-height: 1;
 }
 
 .ad-unit-chips .is-in {
@@ -2330,6 +2406,9 @@ html[data-view="advertise"] [data-view="advertise"] {
 
 .toc a,
 .toc a:visited {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   text-decoration: none;
   color: var(--ink);
   background: var(--card-solid);
@@ -2338,6 +2417,8 @@ html[data-view="advertise"] [data-view="advertise"] {
   padding: 8px 12px;
   font-size: 0.85rem;
   font-weight: 550;
+  line-height: 1;
+  text-align: center;
   box-shadow: var(--chip-shadow);
 }
 
@@ -2411,12 +2492,17 @@ html[data-view="advertise"] [data-view="advertise"] {
 
 .prose ol.path li {
   list-style: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   margin: 0;
   padding: 8px 12px;
   border-radius: 999px;
   background: var(--accent-soft);
   color: var(--ink);
   font-weight: 650;
+  line-height: 1;
+  text-align: center;
 }
 
 .faq {
