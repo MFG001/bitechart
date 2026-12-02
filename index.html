@@ -592,6 +592,31 @@
           <li>Ads never cover the tide chart, marine alerts, or the Go/No-Go card. Anglers trust the forecast, and we keep it that way.</li>
         </ul>
         <div class="sample-ad">
+            <svg class="bait-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+              <symbol id="bait-icon-shrimp" viewBox="0 0 14 14">
+                <path d="M9.8 6.35c1.1-1.85-.35-3.15-2.2-2.4C5.4 4.8 3.55 6.55 3.15 8.7c-.3 1.5.95 2.55 2.3 2.2 1-.25 1.25-1.15.85-1.75-.45-.7-1.5-.55-1.85.15" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M3.2 8.85l-1.85 1.75M3.2 8.85l-2.05-.25M3.2 8.85l-1.15 2.15" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M9.55 4.2l2.5-2.2M9.05 4.5l2.15-1.3" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="8.55" cy="5.15" r=".55" fill="currentColor"/>
+              </symbol>
+              <symbol id="bait-icon-pilchard" viewBox="0 0 14 14">
+                <path d="M1.8 7c1.2-1.9 5-2.8 8.4-.9l2.4-1.5v4.8L10.2 7.9C6.8 9.8 3 8.9 1.8 7z" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="3.9" cy="6.55" r=".55" fill="currentColor"/>
+                <path d="M6.9 5.05l.25-1.35" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+              </symbol>
+              <symbol id="bait-icon-sandflea" viewBox="0 0 14 14">
+                <ellipse cx="7" cy="6.15" rx="3.55" ry="2.35" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M4.2 8.15l-.85 2.35M5.7 8.5l-.25 2.4M8.3 8.5l.25 2.4M9.8 8.15l.85 2.35" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M5.15 4.05l-.85-1.7M8.85 4.05l.85-1.7" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="5.7" cy="5.75" r=".45" fill="currentColor"/>
+                <circle cx="8.3" cy="5.75" r=".45" fill="currentColor"/>
+              </symbol>
+              <symbol id="bait-icon-mullet" viewBox="0 0 14 14">
+                <path d="M2.05 7.1c1-2.5 5.2-3.4 8.3-1.3l2.5-1.6v5.6l-2.5-1.6C7.25 11.3 3.05 10.4 2.05 7.1z" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="4.05" cy="6.55" r=".55" fill="currentColor"/>
+                <path d="M6.15 4.55l-.2-1.45M8.15 4.85l.3-1.35M7.1 9.55l.15 1.25" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+              </symbol>
+            </svg>
           <p class="sample-ad-label">Sample ad</p>
           <div class="sample-devices">
               <figure class="sample-device sample-device-iphone">
@@ -616,6 +641,11 @@
                           <span>Directions</span>
                         </div>
                       </div>
+                      <ul class="ad-unit-bait" aria-label="Live bait: shrimp in stock, pilchards in stock, sand fleas low">
+                        <li class="is-in"><svg class="bait-icon" aria-hidden="true" focusable="false"><use href="#bait-icon-shrimp"></use></svg>shrimp<span class="bait-dot" aria-hidden="true"></span></li>
+                        <li class="is-in"><svg class="bait-icon" aria-hidden="true" focusable="false"><use href="#bait-icon-pilchard"></use></svg>pilchards<span class="bait-dot" aria-hidden="true"></span></li>
+                        <li class="is-low"><svg class="bait-icon" aria-hidden="true" focusable="false"><use href="#bait-icon-sandflea"></use></svg>sand fleas<span class="bait-dot" aria-hidden="true"></span></li>
+                      </ul>
                     </article>
                   </div>
                 </div>
@@ -644,10 +674,10 @@
                         </div>
                       </div>
                       <ul class="ad-unit-chips">
-                        <li><span class="is-in">Live shrimp · In stock</span></li>
-                        <li><span class="is-in">Pilchards · In stock</span></li>
-                        <li><span class="is-low">Sand fleas · Low</span></li>
-                        <li><span class="is-in">Finger mullet · In stock</span></li>
+                        <li><span class="is-in"><svg class="bait-icon" aria-hidden="true" focusable="false"><use href="#bait-icon-shrimp"></use></svg>Live shrimp · In stock</span></li>
+                        <li><span class="is-in"><svg class="bait-icon" aria-hidden="true" focusable="false"><use href="#bait-icon-pilchard"></use></svg>Pilchards · In stock</span></li>
+                        <li><span class="is-low"><svg class="bait-icon" aria-hidden="true" focusable="false"><use href="#bait-icon-sandflea"></use></svg>Sand fleas · Low</span></li>
+                        <li><span class="is-in"><svg class="bait-icon" aria-hidden="true" focusable="false"><use href="#bait-icon-mullet"></use></svg>Finger mullet · In stock</span></li>
                       </ul>
                       <p class="ad-unit-updated">Updated 2h ago</p>
                       <div class="ad-unit-actions" aria-hidden="true">

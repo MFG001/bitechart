@@ -1675,6 +1675,7 @@ html[data-view="advertise"] [data-view="advertise"] {
 
 /* Sample ad: compact iPhone unit and richer iPad unit, navy / sea-foam. */
 .sample-ad {
+  position: relative;
   margin: 4px 0 32px;
 }
 
@@ -1855,6 +1856,75 @@ html[data-view="advertise"] [data-view="advertise"] {
   font-size: 0.68rem;
 }
 
+.ad-unit-iphone .ad-unit-row {
+  padding-bottom: 6px;
+}
+
+.ad-unit-iphone .ad-unit-bait {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  margin: 0;
+  padding: 0 8px 7px;
+  list-style: none;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  color: #3d5c56;
+}
+
+.ad-unit-iphone .ad-unit-bait li {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  white-space: nowrap;
+}
+
+.ad-unit-iphone .ad-unit-bait li + li::before {
+  content: "·";
+  margin: 0 6px 0 5px;
+  color: #8aa39e;
+  font-weight: 500;
+}
+
+.ad-unit-iphone .ad-unit-bait .bait-icon {
+  width: 12px;
+  height: 12px;
+}
+
+.ad-unit-iphone .ad-unit-bait .is-in {
+  color: #0b645a;
+}
+
+.ad-unit-iphone .ad-unit-bait .is-low {
+  color: #a05010;
+}
+
+.ad-unit-iphone .ad-unit-bait .is-out {
+  color: #a13022;
+}
+
+.ad-unit-iphone .ad-unit-bait .bait-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  flex: none;
+  background: currentColor;
+}
+
+.ad-unit-iphone .ad-unit-bait .is-in .bait-dot {
+  background: #0b645a;
+}
+
+.ad-unit-iphone .ad-unit-bait .is-low .bait-dot {
+  background: #ef8a3a;
+}
+
+.ad-unit-iphone .ad-unit-bait .is-out .bait-dot {
+  background: #c13b2a;
+}
+
 /* Richer iPad ad */
 .ad-unit-ipad .ad-unit-top {
   display: flex;
@@ -1925,10 +1995,26 @@ html[data-view="advertise"] [data-view="advertise"] {
   list-style: none;
 }
 
+.bait-sprite {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.bait-icon {
+  display: block;
+  width: 14px;
+  height: 14px;
+  flex: none;
+  overflow: visible;
+  color: inherit;
+}
+
 .ad-unit-chips span {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 5px;
   padding: 5px 9px;
   border-radius: 999px;
   font-size: 0.75rem;
@@ -1936,21 +2022,9 @@ html[data-view="advertise"] [data-view="advertise"] {
   line-height: 1.2;
 }
 
-.ad-unit-chips span::before {
-  content: "";
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  flex: none;
-}
-
 .ad-unit-chips .is-in {
   background: rgba(11, 100, 90, 0.12);
   color: #0b645a;
-}
-
-.ad-unit-chips .is-in::before {
-  background: #0b645a;
 }
 
 .ad-unit-chips .is-low {
@@ -1958,8 +2032,9 @@ html[data-view="advertise"] [data-view="advertise"] {
   color: #a05010;
 }
 
-.ad-unit-chips .is-low::before {
-  background: #ef8a3a;
+.ad-unit-chips .is-out {
+  background: rgba(193, 59, 42, 0.12);
+  color: #a13022;
 }
 
 .ad-unit-updated {
@@ -1993,6 +2068,13 @@ html[data-view="advertise"] [data-view="advertise"] {
   .ad-unit-iphone .ad-unit-offer {
     font-size: 0.68rem;
     letter-spacing: -0.01em;
+  }
+  .ad-unit-iphone .ad-unit-bait {
+    font-size: 0.625rem;
+    padding: 0 7px 6px;
+  }
+  .ad-unit-iphone .ad-unit-bait li + li::before {
+    margin: 0 5px 0 4px;
   }
 }
 
