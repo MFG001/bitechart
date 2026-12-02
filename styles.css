@@ -1717,6 +1717,16 @@ html[data-view="advertise"] [data-view="advertise"] {
   text-transform: uppercase;
 }
 
+.sample-device-caption {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
 .sample-device-iphone {
   width: min(100%, 392px);
   flex: none;
@@ -1782,10 +1792,16 @@ html[data-view="advertise"] [data-view="advertise"] {
 }
 
 .ad-unit-logo picture,
-.ad-unit-logo img {
+.ad-unit-logo img,
+.ad-unit-logo svg {
   display: block;
   width: 100%;
   height: 100%;
+}
+
+.ad-unit-logo.marina-badge {
+  background: #0b2232;
+  color: #d9f4ee;
 }
 
 .ad-unit-actions {
