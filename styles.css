@@ -1702,7 +1702,7 @@ html[data-view="advertise"] [data-view="advertise"] {
 .sample-phone {
   margin: 0;
   justify-self: center;
-  width: min(100%, 340px);
+  width: min(100%, 360px);
 }
 
 .sample-phone-bezel {
@@ -1778,8 +1778,9 @@ html[data-view="advertise"] [data-view="advertise"] {
 .sample-meta {
   margin: 0;
   color: #4d6a72;
-  font-size: 0.82rem;
-  line-height: 1.4;
+  font-size: 0.8rem;
+  line-height: 1.35;
+  white-space: nowrap;
 }
 
 .sample-offer {
@@ -1911,7 +1912,7 @@ html[data-view="advertise"] [data-view="advertise"] {
 
 @media (min-width: 860px) {
   .sample-ad-layout {
-    grid-template-columns: minmax(260px, 340px) minmax(0, 1fr);
+    grid-template-columns: minmax(260px, 360px) minmax(0, 1fr);
     gap: 32px;
     align-items: center;
   }
