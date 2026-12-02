@@ -1742,6 +1742,27 @@ html[data-view="advertise"] [data-view="advertise"] {
   background: var(--brass);
 }
 
+.ad-interactive {
+  width: fit-content;
+  max-width: 42rem;
+  margin: 0 0 18px;
+  padding: 8px 14px 8px 12px;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--brass);
+  border-radius: 10px;
+  background: var(--card-solid);
+  box-shadow: var(--chip-shadow);
+  color: var(--ink);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.ad-interactive strong {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--brass-ink);
+}
+
 .ad-actions {
   display: flex;
   flex-wrap: wrap;
