@@ -1877,20 +1877,20 @@ html[data-view="advertise"] [data-view="advertise"] {
 .ad-unit-iphone .ad-unit-bait li {
   display: inline-flex;
   align-items: center;
-  gap: 3px;
+  gap: 4px;
   white-space: nowrap;
 }
 
 .ad-unit-iphone .ad-unit-bait li + li::before {
   content: "·";
-  margin: 0 6px 0 5px;
+  margin: 0 7px 0 6px;
   color: #8aa39e;
   font-weight: 500;
 }
 
 .ad-unit-iphone .ad-unit-bait .bait-icon {
-  width: 12px;
-  height: 12px;
+  width: 18px;
+  height: 18px;
 }
 
 .ad-unit-iphone .ad-unit-bait .is-in {
@@ -1903,26 +1903,6 @@ html[data-view="advertise"] [data-view="advertise"] {
 
 .ad-unit-iphone .ad-unit-bait .is-out {
   color: #a13022;
-}
-
-.ad-unit-iphone .ad-unit-bait .bait-dot {
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  flex: none;
-  background: currentColor;
-}
-
-.ad-unit-iphone .ad-unit-bait .is-in .bait-dot {
-  background: #0b645a;
-}
-
-.ad-unit-iphone .ad-unit-bait .is-low .bait-dot {
-  background: #ef8a3a;
-}
-
-.ad-unit-iphone .ad-unit-bait .is-out .bait-dot {
-  background: #c13b2a;
 }
 
 /* Richer iPad ad */
@@ -2004,18 +1984,19 @@ html[data-view="advertise"] [data-view="advertise"] {
 
 .bait-icon {
   display: block;
-  width: 14px;
-  height: 14px;
+  width: 22px;
+  height: 22px;
   flex: none;
   overflow: visible;
   color: inherit;
+  fill: currentColor;
 }
 
 .ad-unit-chips span {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  padding: 5px 9px;
+  gap: 6px;
+  padding: 5px 10px 5px 7px;
   border-radius: 999px;
   font-size: 0.75rem;
   font-weight: 600;
@@ -2070,11 +2051,7 @@ html[data-view="advertise"] [data-view="advertise"] {
     letter-spacing: -0.01em;
   }
   .ad-unit-iphone .ad-unit-bait {
-    font-size: 0.625rem;
     padding: 0 7px 6px;
-  }
-  .ad-unit-iphone .ad-unit-bait li + li::before {
-    margin: 0 5px 0 4px;
   }
 }
 
