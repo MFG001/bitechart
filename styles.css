@@ -1673,9 +1673,14 @@ html[data-view="advertise"] [data-view="advertise"] {
   margin: 0 0 28px;
 }
 
-/* Sample ad: 1:1 copy of ads-web .ad-card / .preview listing (advertise app). */
+/* Sample ad: 1:1 ads-web .ad-card on iPhone (390) and iPad (910 content column). */
 .sample-ad {
   margin: 8px 0 36px;
+}
+
+.sample-ad-inner {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
 }
 
 .sample-ad-label {
@@ -1694,30 +1699,52 @@ html[data-view="advertise"] [data-view="advertise"] {
   text-transform: uppercase;
 }
 
-.sample-ad-layout {
+.sample-devices {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  gap: 36px 48px;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 28px 36px;
+  margin: 0 0 28px;
+  padding: 0 16px;
+  overflow-x: auto;
 }
 
-.sample-phone {
+.sample-device {
   margin: 0;
   flex: none;
-  width: 410px; /* 390px iPhone screen + 10px bezel on each side, 1:1 */
-  max-width: 100%;
 }
 
-.sample-phone-bezel {
+.sample-device-label {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.sample-device-iphone {
+  width: 410px; /* 390px iPhone 14/15 screen + 10px bezel each side, 1:1 */
+}
+
+.sample-device-ipad {
+  width: 962px; /* 942px screen (910 card + 16 inset) + 10px bezel each side */
+}
+
+.sample-device-bezel {
   padding: 12px 10px 14px;
   border-radius: 40px;
   background: #0b2232;
   box-shadow: var(--shadow-lg);
 }
 
-.sample-phone-screen {
-  width: 390px;
-  max-width: 100%;
+.sample-device-ipad .sample-device-bezel {
+  padding: 10px;
+  border-radius: 24px;
+}
+
+.sample-device-screen {
   padding: 16px;
   border-radius: 28px;
   background: #d9f4ee;
@@ -1725,6 +1752,22 @@ html[data-view="advertise"] [data-view="advertise"] {
   font-family: Inter, "Segoe UI", sans-serif;
   font-size: 16px;
   line-height: 1.4;
+}
+
+.sample-device-iphone .sample-device-screen {
+  width: 390px;
+  max-width: none;
+}
+
+.sample-device-ipad .sample-device-screen {
+  width: 942px; /* 910px ad + 16px seafoam inset on each side */
+  max-width: none;
+  padding: 16px;
+  border-radius: 16px;
+}
+
+.sample-device-ipad .sample-ad-card {
+  width: 910px;
 }
 
 /* Exact ads-web preview card: 18px pad, 20px radius, 64px logo, 12px gap. */
@@ -1797,8 +1840,9 @@ html[data-view="advertise"] [data-view="advertise"] {
   margin: 0;
   padding: 0;
   list-style: none;
-  display: grid;
-  gap: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
 }
 
 .sample-ad-notes li {
@@ -1826,8 +1870,18 @@ html[data-view="advertise"] [data-view="advertise"] {
 }
 
 @media (max-width: 439px) {
-  .sample-phone {
+  .sample-device-iphone {
     width: 100%;
+  }
+  .sample-device-iphone .sample-device-screen {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 720px) {
+  .sample-ad-notes {
+    display: grid;
+    gap: 16px;
   }
 }
 
