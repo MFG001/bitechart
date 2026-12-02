@@ -1673,19 +1673,14 @@ html[data-view="advertise"] [data-view="advertise"] {
   margin: 0 0 28px;
 }
 
-/* Sample ad: 1:1 ads-web .ad-card on iPhone (390) and iPad (910 content column). */
+/* Sample ad: compact iPhone unit and richer iPad unit, navy / sea-foam. */
 .sample-ad {
-  margin: 8px 0 36px;
-}
-
-.sample-ad-inner {
-  width: min(1120px, calc(100% - 32px));
-  margin: 0 auto;
+  margin: 4px 0 32px;
 }
 
 .sample-ad-label {
   width: fit-content;
-  margin: 0 0 20px;
+  margin: 0 0 18px;
   padding: 5px 11px;
   border-radius: 999px;
   border: 1px solid var(--line);
@@ -1702,29 +1697,19 @@ html[data-view="advertise"] [data-view="advertise"] {
 .sample-devices {
   display: flex;
   flex-wrap: wrap;
-  justify-content: safe center;
   align-items: flex-start;
-  gap: 28px 36px;
-  margin: 0 0 28px;
-  padding: 0 16px;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-}
-
-@media (max-width: 1439px) {
-  .sample-devices {
-    justify-content: flex-start;
-  }
+  gap: 24px 28px;
 }
 
 .sample-device {
   margin: 0;
-  flex: none;
+  min-width: 0;
 }
 
 .sample-device-label {
   margin: 0 0 8px;
   color: var(--muted);
+  font-family: var(--font-display);
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -1732,164 +1717,266 @@ html[data-view="advertise"] [data-view="advertise"] {
 }
 
 .sample-device-iphone {
-  width: 410px; /* 390px iPhone 14/15 screen + 10px bezel each side, 1:1 */
+  width: min(100%, 392px);
+  flex: none;
 }
 
 .sample-device-ipad {
-  width: 962px; /* 942px screen (910 card + 16 inset) + 10px bezel each side */
+  width: min(100%, 680px);
+  flex: 1 1 280px;
 }
 
 .sample-device-bezel {
-  padding: 12px 10px 14px;
-  border-radius: 40px;
+  padding: 10px;
+  border-radius: 28px;
   background: #0b2232;
   box-shadow: var(--shadow-lg);
 }
 
 .sample-device-ipad .sample-device-bezel {
+  border-radius: 20px;
   padding: 10px;
-  border-radius: 24px;
 }
 
 .sample-device-screen {
-  padding: 16px;
-  border-radius: 28px;
+  padding: 12px;
+  border-radius: 18px;
   background: #d9f4ee;
-  color: #0b2232;
-  font-family: Inter, "Segoe UI", sans-serif;
-  font-size: 16px;
-  line-height: 1.4;
-}
-
-.sample-device-iphone .sample-device-screen {
-  width: 390px;
-  max-width: none;
 }
 
 .sample-device-ipad .sample-device-screen {
-  width: 942px; /* 910px ad + 16px seafoam inset on each side */
-  max-width: none;
-  padding: 16px;
-  border-radius: 16px;
+  border-radius: 12px;
 }
 
-.sample-device-ipad .sample-ad-card {
-  width: 910px;
-}
-
-/* Exact ads-web preview card: 18px pad, 20px radius, 64px logo, 12px gap. */
-.sample-ad-card {
-  display: flex;
-  gap: 12px;
-  align-items: flex-start;
-  padding: 18px;
-  border-radius: 20px;
-  border: 1px solid rgba(11, 34, 50, 0.14);
+/* Distinct ad box */
+.ad-unit {
   background: #ffffff;
-}
-
-.sample-ad-logo {
-  width: 64px;
-  height: 64px;
-  border-radius: 16px;
-  background: #d9f4ee;
+  border: 1px solid rgba(11, 34, 50, 0.22);
+  border-radius: 14px;
   overflow: hidden;
-  flex: none;
+  box-shadow: 0 1px 3px rgba(11, 34, 50, 0.08);
+  color: #0b2232;
+  font-family: var(--font-body);
 }
 
-.sample-ad-logo svg {
-  display: block;
-  width: 64px;
-  height: 64px;
-}
-
-.sample-ad-body {
-  min-width: 0;
-}
-
-.sample-ad-body strong {
-  display: block;
-  font-family: Inter, "Segoe UI", sans-serif;
-  font-size: 16px;
+.ad-unit-kicker {
+  margin: 0;
+  padding: 4px 10px;
+  background: #d9f4ee;
+  border-bottom: 1px solid rgba(11, 34, 50, 0.1);
+  color: #0b2232;
+  font-family: var(--font-display);
+  font-size: 0.62rem;
   font-weight: 700;
-  color: #0b2232;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
 }
 
-.sample-ad-body > p {
-  margin: 0;
-  font-size: 16px;
-  color: #0b2232;
-}
-
-.sample-ad-meta,
-.sample-ad-bait {
-  color: #3d5c56;
-  font-size: 13px;
-}
-
-.sample-ad-actions {
-  display: flex;
-  gap: 8px;
-  margin-top: 8px;
-}
-
-.sample-ad-actions span {
-  background: #0b2232;
-  color: #d9f4ee;
-  border-radius: 999px;
-  padding: 8px 12px;
-  font-size: 13px;
-  line-height: 1.2;
-  font-weight: 400;
-}
-
-.sample-ad-notes {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px 28px;
-}
-
-.sample-ad-notes li {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  color: var(--ink);
-  font-size: 0.98rem;
-  line-height: 1.35;
-}
-
-.sample-ad-notes li span {
+.ad-unit-logo {
   flex: none;
+  overflow: hidden;
+  background: #0b2232;
+}
+
+.ad-unit-logo svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.ad-unit-actions {
+  display: flex;
+  flex: none;
+  gap: 6px;
+}
+
+.ad-unit-actions span {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
+  border-radius: 999px;
   background: #0b2232;
   color: #d9f4ee;
-  font-family: var(--font-display);
-  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* Compact single-row iPhone ad */
+.ad-unit-iphone .ad-unit-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px;
+}
+
+.ad-unit-iphone .ad-unit-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+}
+
+.ad-unit-iphone .ad-unit-copy {
+  min-width: 0;
+  flex: 1;
+}
+
+.ad-unit-iphone strong {
+  display: block;
+  font-size: 0.78rem;
   font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
-@media (max-width: 439px) {
-  .sample-device-iphone {
-    width: 100%;
-  }
-  .sample-device-iphone .sample-device-screen {
-    max-width: 100%;
-  }
+.ad-unit-iphone .ad-unit-offer {
+  margin: 2px 0 0;
+  font-size: 0.72rem;
+  line-height: 1.25;
+  color: #3d5c56;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
-@media (max-width: 720px) {
-  .sample-ad-notes {
-    display: grid;
-    gap: 16px;
-  }
+.ad-unit-iphone .ad-unit-actions {
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ad-unit-iphone .ad-unit-actions span {
+  min-height: 18px;
+  padding: 0 7px;
+  font-size: 0.68rem;
+}
+
+/* Richer iPad ad */
+.ad-unit-ipad .ad-unit-top {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 14px 16px 0;
+}
+
+.ad-unit-ipad .ad-unit-logo {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+}
+
+.ad-unit-ipad .ad-unit-copy {
+  min-width: 0;
+  flex: 1;
+}
+
+.ad-unit-name-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.ad-unit-ipad strong {
+  font-size: 1.12rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.ad-unit-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(239, 138, 58, 0.18);
+  color: #a05010;
+  font-family: var(--font-display);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.3;
+}
+
+.ad-unit-ipad .ad-unit-offer {
+  margin: 5px 0 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.ad-unit-meta {
+  margin: 4px 0 0;
+  color: #3d5c56;
+  font-size: 0.82rem;
+  line-height: 1.35;
+}
+
+.ad-unit-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 16px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ad-unit-chips span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 9px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.ad-unit-chips span::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex: none;
+}
+
+.ad-unit-chips .is-in {
+  background: rgba(11, 100, 90, 0.12);
+  color: #0b645a;
+}
+
+.ad-unit-chips .is-in::before {
+  background: #0b645a;
+}
+
+.ad-unit-chips .is-low {
+  background: rgba(239, 138, 58, 0.16);
+  color: #a05010;
+}
+
+.ad-unit-chips .is-low::before {
+  background: #ef8a3a;
+}
+
+.ad-unit-updated {
+  margin: 8px 16px 0;
+  color: #3d5c56;
+  font-size: 0.75rem;
+}
+
+.ad-unit-ipad .ad-unit-actions {
+  margin: 12px 16px 14px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ad-unit-ipad .ad-unit-actions span {
+  min-height: 34px;
+  padding: 0 14px;
+  font-size: 0.82rem;
 }
 
 .audience-grid {
