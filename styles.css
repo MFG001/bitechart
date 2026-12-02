@@ -506,6 +506,16 @@ html[data-view="advertise"] [data-view="advertise"] {
   border-color: var(--accent);
 }
 
+.button-brass,
+.button-brass:visited {
+  background: var(--brass);
+  color: #0b2232;
+}
+
+.button-brass:hover {
+  filter: brightness(1.06);
+}
+
 .tray {
   background: var(--specular), var(--tray);
   border: 1px solid var(--line);
