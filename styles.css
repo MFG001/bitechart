@@ -544,6 +544,13 @@ html[data-view="advertise"] [data-view="advertise"] {
   gap: 14px;
 }
 
+.stage-phones {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+  align-content: start;
+}
+
 .fig {
   margin: 2px 8px 16px;
   color: var(--muted);
@@ -1477,6 +1484,132 @@ html[data-view="advertise"] [data-view="advertise"] {
   color: var(--ink-soft);
   font-size: 0.92rem;
   line-height: 1.5;
+}
+
+.device-reports .micro {
+  margin-top: 0;
+}
+
+.reports-lede {
+  margin: 0 0 10px;
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.reports-share {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 0 2px;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: var(--brass);
+  color: #0b2232;
+  font-weight: 650;
+  font-size: 0.88rem;
+}
+
+.reports-share .device-mark {
+  width: 22px;
+  color: #0b2232;
+}
+
+.reports-water {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 12px 0 8px;
+  font-weight: 650;
+  font-size: 0.88rem;
+}
+
+.reports-water span {
+  color: var(--muted);
+  font-weight: 500;
+  font-size: 0.75rem;
+}
+
+.board {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.board li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  column-gap: 10px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: var(--accent-soft);
+}
+
+.board-copy {
+  min-width: 0;
+}
+
+.board strong {
+  display: block;
+  font-weight: 650;
+  font-size: 0.92rem;
+  letter-spacing: -0.02em;
+}
+
+.board-meta {
+  display: block;
+  margin-top: 1px;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.board-note {
+  margin-top: 4px;
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+.board-author {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.board-badge {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 50%, #0b2232 0 35%, transparent 38% 100%), var(--brass);
+  box-shadow: 0 0 0 2px rgba(185, 131, 58, 0.28);
+  flex: none;
+}
+
+.board-likes {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 2px;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.board-likes svg {
+  width: 15px;
+  height: 15px;
+  display: block;
 }
 
 .sample-note {
