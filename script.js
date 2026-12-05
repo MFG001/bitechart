@@ -47,6 +47,7 @@
     forecast: "features",
     "fish-guide": "features",
     "on-the-water": "features",
+    "bite-reports": "home",
     coverage: "coverage",
     waters: "coverage",
     membership: "membership",
@@ -69,7 +70,7 @@
     }
     var hash = (location.hash || "").replace(/^#/, "");
     var target = hash ? document.getElementById(hash) : null;
-    if ((hash === "forecast" || hash === "fish-guide" || hash === "on-the-water") && target) target.scrollIntoView();
+    if ((hash === "forecast" || hash === "fish-guide" || hash === "on-the-water" || hash === "bite-reports") && target) target.scrollIntoView();
     else window.scrollTo(0, 0);
   }
 

@@ -20,6 +20,7 @@
           features: "features",
           forecast: "features",
           "on-the-water": "features",
+          "bite-reports": "home",
           coverage: "coverage",
           waters: "coverage",
           membership: "membership",
@@ -373,43 +374,13 @@
         <h2>Why anglers choose BiteChart.</h2>
         <p class="intro">Social fishing apps burn the spot. BiteChart keeps your pins private and still learns the tide, barometer, and moon that produce fish where you actually fish.</p>
         <div class="feature-grid">
-          <article class="card feature feature-report" id="bite-reports">
-            <div class="feature-report-copy">
-              <h3>Bite reports</h3>
-              <p>See what&rsquo;s biting nearby. Follow anglers you trust. Success rate counts only photo-verified catches, and photos never reveal your spot&mdash;location data is stripped before a picture uploads. Every plan is zero spot-burning unless you choose to share the exact spot.</p>
-              <p>By default a report shows the water name and an area of about 7 miles. You can share the exact spot, or keep the report private on your phone. Anglers can like a report and earn shareable badges: Deckhand at 10 likes, First Mate at 50, Guide at 250, and Captain at 1,000. There are no comments yet. Report or block a post, or delete one of yours, any time.</p>
-            </div>
-            <figure class="report-example">
-              <div class="report-example-photo">
-                <picture>
-                  <source type="image/webp" srcset="assets/reports/bass-catch.webp">
-                  <img src="assets/reports/bass-catch.jpg" width="900" height="675" alt="Two hands holding a largemouth bass on a lake shore at dusk, a sample photo-verified bite report.">
-                </picture>
-                <span class="photo-verified">
-                  <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M6.15 11.35 3.4 8.6l1.05-1.05 1.7 1.7 4.4-4.5 1.05 1.05z"/></svg>
-                  Photo verified
-                </span>
-              </div>
-              <figcaption>
-                <p class="report-example-species">Largemouth bass</p>
-                <p class="report-example-meta">Soft plastic &middot; 2 hr ago &middot; The lake</p>
-                <div class="report-example-angler">
-                  <div class="report-example-who">
-                    <span class="report-example-name">Sam <span class="board-badge" title="Deckhand"></span></span>
-                    <span class="report-example-rate">64% success</span>
-                  </div>
-                  <span class="follow-pill">Follow</span>
-                  <span class="board-likes">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.2A4 4 0 0 1 12 7.5 4 4 0 0 1 19 10.8C19 15.6 12 20 12 20z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
-                    9
-                  </span>
-                </div>
-              </figcaption>
-            </figure>
-          </article>
           <article class="card feature">
             <h3>Zero spot-burning</h3>
             <p>Your exact spots stay private. Bite reports show the water name, not your pin, unless you choose to share the exact spot. BiteChart still learns the tide, pressure, and moon that turn on the bite where you fish.</p>
+          </article>
+          <article class="card feature">
+            <h3>Bite reports</h3>
+            <p>See what&rsquo;s biting nearby. Follow anglers you trust. Success rate counts only photo-verified catches, and photos never reveal your spot&mdash;location data is stripped before a picture uploads. Every plan is zero spot-burning unless you choose to share the exact spot. By default a report shows the water name and an area of about 7 miles. You can share the exact spot, or keep the report private on your phone. Anglers can like a report and earn shareable badges: Deckhand at 10 likes, First Mate at 50, Guide at 250, and Captain at 1,000. There are no comments yet. Report or block a post, or delete one of yours, any time.</p>
           </article>
           <article class="card feature">
             <h3>True offshore GPS &amp; live NOAA buoys</h3>
@@ -890,6 +861,48 @@
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+
+    <section class="section view" id="bite-reports" data-view="home">
+      <div class="wrap">
+        <p class="kicker">Bite reports</p>
+        <h2>A catch you can trust.</h2>
+        <p class="intro">Follow anglers you trust. Success rate counts only photo-verified catches, and photos never reveal your spot&mdash;location data is stripped before a picture uploads. Every plan is zero spot-burning unless you choose to share the exact spot.</p>
+        <article class="card feature feature-report">
+          <div class="feature-report-copy">
+            <h3>What&rsquo;s biting</h3>
+            <p>By default a report shows the water name and an area of about 7 miles. You can share the exact spot, or keep the report private on your phone. Anglers can like a report and earn shareable badges: Deckhand at 10 likes, First Mate at 50, Guide at 250, and Captain at 1,000. There are no comments yet.</p>
+          </div>
+          <figure class="report-example">
+            <div class="report-example-photo">
+              <picture>
+                <source type="image/webp" srcset="assets/reports/bass-catch.webp">
+                <img src="assets/reports/bass-catch.jpg" width="900" height="675" alt="Two hands holding a largemouth bass on a lake shore at dusk, a sample photo-verified bite report.">
+              </picture>
+              <span class="photo-verified">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M6.15 11.35 3.4 8.6l1.05-1.05 1.7 1.7 4.4-4.5 1.05 1.05z"/></svg>
+                Photo verified
+              </span>
+            </div>
+            <figcaption>
+              <p class="report-example-species">Largemouth bass</p>
+              <p class="report-example-meta">Soft plastic &middot; 2 hr ago &middot; The lake</p>
+              <div class="report-example-angler">
+                <div class="report-example-who">
+                  <span class="report-example-name">Sam <span class="board-badge" title="Deckhand"></span></span>
+                  <span class="report-example-rate">64% success</span>
+                </div>
+                <span class="follow-pill">Follow</span>
+                <span class="board-likes">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.2A4 4 0 0 1 12 7.5 4 4 0 0 1 19 10.8C19 15.6 12 20 12 20z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                  9
+                </span>
+              </div>
+            </figcaption>
+          </figure>
+        </article>
       </div>
     </section>
 
