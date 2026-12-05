@@ -2702,7 +2702,7 @@ section[id] {
 
   .stage {
     grid-template-columns: minmax(0, 1.35fr) minmax(240px, 0.78fr);
-    align-items: end;
+    align-items: start;
     gap: 28px;
   }
 
