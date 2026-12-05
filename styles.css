@@ -3079,3 +3079,11 @@ section[id] {
     scroll-margin-top: 220px;
   }
 }
+
+.fg-actions {
+  margin: 4px 0 0;
+}
+
+.fg-actions .button {
+  display: inline-flex;
+}
