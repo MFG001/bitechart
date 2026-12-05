@@ -45,6 +45,7 @@
   var viewMap = {
     features: "features",
     forecast: "features",
+    "fish-guide": "features",
     "on-the-water": "features",
     coverage: "coverage",
     waters: "coverage",
@@ -68,7 +69,7 @@
     }
     var hash = (location.hash || "").replace(/^#/, "");
     var target = hash ? document.getElementById(hash) : null;
-    if ((hash === "forecast" || hash === "on-the-water") && target) target.scrollIntoView();
+    if ((hash === "forecast" || hash === "fish-guide" || hash === "on-the-water") && target) target.scrollIntoView();
     else window.scrollTo(0, 0);
   }
 

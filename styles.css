@@ -2996,3 +2996,86 @@ section[id] {
     color: #000;
   }
 }
+
+/* Fish Guide */
+.fg {
+  display: grid;
+  gap: 28px;
+  align-items: center;
+}
+
+.fg-list {
+  display: grid;
+  gap: 12px;
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+  color: var(--ink-soft);
+}
+
+.fg-list li {
+  padding-left: 16px;
+  border-left: 3px solid var(--brass);
+}
+
+.fg-list strong {
+  color: var(--ink);
+}
+
+.fg-note {
+  max-width: 42rem;
+  font-size: 0.9375rem;
+  color: var(--ink-soft);
+}
+
+.fg-shots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 34rem;
+}
+
+.fg-shot {
+  margin: 0;
+}
+
+.fg-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 540 / 1000;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  background: var(--foam);
+  box-shadow: 0 10px 30px rgba(11, 34, 50, 0.14);
+}
+
+.fg-shot figcaption {
+  margin-top: 8px;
+  font-size: 0.8125rem;
+  text-align: center;
+  color: var(--muted);
+}
+
+:root[data-theme="dark"] .fg-shot img {
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35);
+}
+
+@media (min-width: 880px) {
+  .fg {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: 48px;
+  }
+}
+
+#fish-guide {
+  scroll-margin-top: 92px;
+}
+
+@media (max-width: 700px) {
+  #fish-guide {
+    scroll-margin-top: 220px;
+  }
+}
